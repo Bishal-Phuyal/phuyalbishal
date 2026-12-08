@@ -20,16 +20,16 @@ py -m http.server 8000
 
 Then open <http://localhost:8000> in your browser. Keep the terminal window open while previewing. Press Ctrl+C in that window to stop the server.
 
-## Replace example content with verified information
+## Keep the portfolio accurate
 
-The project titles are examples to confirm or replace, not claims that the work has been completed. Before publishing:
+The page identifies Bishal Phuyal as a Bachelor of Civil Engineering (BCE) student at Purwanchal Campus, Tribhuvan University (TU), Nepal. It lists six confirmed tools and a completed 10-day survey camp. It has no project showcase because the earlier project titles were examples, not verified work.
 
-1. Confirm which project topics describe real work. Replace or remove the example labels only after confirmation.
-2. Add only descriptions, methods, dates, tools, results, and measurements that Bishal verifies. Do not invent metrics or outcomes.
-3. Confirm software and equipment experience before changing “experience to confirm.” Do not add ratings, stars, or proficiency claims without approval.
-4. Add the university, education dates, survey-camp details, workshops, or certifications only after they are confirmed. Remove a section entry if it does not apply.
-5. Add only contact links and addresses Bishal has approved for public display. The surname-first form is “Phuyal, Bishal”; the display name is “Bishal Phuyal.”
-6. Review the wording and page in a browser before publishing. Remove internal editing notes that are not intended for visitors.
+Before adding more information:
+
+- Add a project only after Bishal confirms it is real and approves its description, tools, dates, and results.
+- Do not add grades, dates, proficiency ratings, workshops, certifications, or other details unless they are confirmed.
+- Add public contact details only with Bishal's approval. The display name is “Bishal Phuyal”; the surname-first form is “Phuyal, Bishal.”
+- Preview the page in a browser and remove any internal editing notes before publishing.
 
 ## CV
 
@@ -43,17 +43,14 @@ When the real, approved PDF is ready:
 
 Do not create a pretend or sample CV PDF.
 
-## Contact form: Web3Forms
+## Contact
 
-The form is inactive while its configuration contains `YOUR_WEB3FORMS_ACCESS_KEY`. It does not send anything in that state.
+No public email address or Web3Forms access key is present in the repository, so the Contact section is intentionally minimal and has no nonfunctional form controls.
 
-To configure it, first review Web3Forms' [installation instructions](https://docs.web3forms.com/getting-started/installation) and [privacy policy](https://web3forms.com/privacy), then:
+To make Contact functional, Bishal can provide either:
 
-1. Create a Web3Forms access key through their service.
-2. In `index.html`, replace the placeholder value in `data-web3forms-access-key="YOUR_WEB3FORMS_ACCESS_KEY"` with that access key.
-3. Preview the site, submit a test message yourself, and confirm that Web3Forms reports success before telling anyone the form works.
-
-A Web3Forms access key is a **public form key**, not a private password. A key placed in a static website can be seen by visitors and may be reused by others. Never put an account password, private API secret, or other confidential credential in the page. When configured, the sender's name, email address, and message are sent to Web3Forms for processing and delivery; Web3Forms and its service providers may process submission and request information under their policies. The site includes a notice for visitors. Keep it accurate, collect only what is needed, and check the provider's current privacy terms before activating the form. The page reports success only when Web3Forms returns a successful response.
+- A public email address to add as a `mailto:` link; or
+- A Web3Forms public access key and approval to add a form. The key is visible in a static site and is not a private password. Form submissions would be sent to Web3Forms, so review its [installation instructions](https://docs.web3forms.com/getting-started/installation) and [privacy policy](https://web3forms.com/privacy) before enabling the form. Never place a private account password or secret API credential in the website.
 
 ## Publish with GitHub Pages
 
