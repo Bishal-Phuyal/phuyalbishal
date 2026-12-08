@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found | Bishal Phuyal</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; background: #f4f7fa; color: #182433; }
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 1.5rem; }
+    main { width: min(100%, 42rem); padding: clamp(1.5rem, 5vw, 3rem); border: 1px solid #65758b; border-radius: 1rem; background: #fff; }
+    h1 { color: #17324d; }
+    a { display: inline-block; margin: .35rem .35rem .35rem 0; padding: .75rem 1rem; border: 2px solid #17324d; border-radius: .4rem; background: #17324d; color: #fff; font-weight: 700; }
+    a:focus-visible { outline: 3px solid #8a4b00; outline-offset: 3px; }
+    @media (prefers-color-scheme: dark) {
+      :root { background: #101923; color: #e8eef5; }
+      main { background: #172534; border-color: #8292a3; }
+      h1 { color: #e8eef5; }
+      a { border-color: #a5d1f0; background: #a5d1f0; color: #101923; }
+      a:focus-visible { outline-color: #ffd27a; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p>404 · Page not found</p>
+    <h1>This page is not here.</h1>
+    <p>The address may have changed, or the page may not exist.</p>
+    <p><a id="github-home" href="/phuyalbishal/">GitHub Pages project home (/phuyalbishal/) — use on the GitHub Pages host</a></p>
+    <p><a id="custom-home" href="https://phuyalbishal.com.np/">Custom-domain home (https://phuyalbishal.com.np/) — only if the domain is active</a></p>
+    <noscript><p>JavaScript is unavailable. Choose the link matching the site address you are visiting. The custom-domain link works only after that domain is active.</p></noscript>
+  </main>
+  <script>
+    (function () {
+      var githubHome = document.getElementById('github-home');
+      var customHome = document.getElementById('custom-home');
+      var hostname = window.location.hostname;
+      if (hostname.endsWith('.github.io')) {
+        githubHome.href = window.location.origin + '/phuyalbishal/';
+        githubHome.textContent = 'Back to Home';
+      } else if (hostname === 'phuyalbishal.com.np') {
+        customHome.href = '/';
+        customHome.textContent = 'Back to Home';
+        githubHome.hidden = true;
+      }
+    }());
+  </script>
+</body>
+</html>
