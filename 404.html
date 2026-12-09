@@ -5,43 +5,113 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Page not found | Bishal Phuyal</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <style>
-    :root { color-scheme: light dark; font-family: system-ui, sans-serif; background: #f4f7fa; color: #182433; }
-    * { box-sizing: border-box; }
-    body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 1.5rem; }
-    main { width: min(100%, 42rem); padding: clamp(1.5rem, 5vw, 3rem); border: 1px solid #65758b; border-radius: 1rem; background: #fff; }
-    h1 { color: #17324d; }
-    a { display: inline-block; margin: .35rem .35rem .35rem 0; padding: .75rem 1rem; border: 2px solid #17324d; border-radius: .4rem; background: #17324d; color: #fff; font-weight: 700; }
-    a:focus-visible { outline: 3px solid #8a4b00; outline-offset: 3px; }
+    :root {
+      color-scheme: light dark;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --ink: #111924;
+      --muted: #4b596c;
+      --border: #d4dce5;
+      --accent: #17324d;
+      --accent-ink: #ffffff;
+      --focus: #8a4b00;
+    }
     @media (prefers-color-scheme: dark) {
-      :root { background: #101923; color: #e8eef5; }
-      main { background: #172534; border-color: #8292a3; }
-      h1 { color: #e8eef5; }
-      a { border-color: #a5d1f0; background: #a5d1f0; color: #101923; }
-      a:focus-visible { outline-color: #ffd27a; }
+      :root {
+        --bg: #0d131a;
+        --surface: #131c26;
+        --ink: #edf2f7;
+        --muted: #9fb0c3;
+        --border: #253343;
+        --accent: #95c9ef;
+        --accent-ink: #0d131a;
+        --focus: #f3ba52;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    main {
+      width: min(100%, 38rem);
+      padding: clamp(1.75rem, 5vw, 3rem);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+    .kicker {
+      margin: 0 0 0.5rem;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      line-height: 1.15;
+    }
+    p {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a.primary {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    a:focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 3px;
     }
   </style>
 </head>
 <body>
   <main>
-    <p>404 · Page not found</p>
+    <p class="kicker">404 · Page not found</p>
     <h1>This page is not here.</h1>
-    <p>The address may have changed, or the page may not exist.</p>
-    <p><a id="github-home" href="/phuyalbishal/">GitHub Pages project home (/phuyalbishal/) — use on the GitHub Pages host</a></p>
-    <p><a id="custom-home" href="https://phuyalbishal.com.np/">Custom-domain home (https://phuyalbishal.com.np/) — only if the domain is active</a></p>
-    <noscript><p>JavaScript is unavailable. Choose the link matching the site address you are visiting. The custom-domain link works only after that domain is active.</p></noscript>
+    <p>The address may have moved or does not exist. Return to the main portfolio page below.</p>
+    <div class="actions">
+      <a id="home-link" class="primary" href="/">Back to Home</a>
+      <a id="github-home" href="/phuyalbishal/">GitHub Pages Home</a>
+    </div>
   </main>
   <script>
     (function () {
+      var homeLink = document.getElementById('home-link');
       var githubHome = document.getElementById('github-home');
-      var customHome = document.getElementById('custom-home');
       var hostname = window.location.hostname;
       if (hostname.endsWith('.github.io')) {
-        githubHome.href = window.location.origin + '/phuyalbishal/';
-        githubHome.textContent = 'Back to Home';
-      } else if (hostname === 'phuyalbishal.com.np') {
-        customHome.href = '/';
-        customHome.textContent = 'Back to Home';
+        homeLink.href = window.location.origin + '/phuyalbishal/';
+        githubHome.hidden = true;
+      } else {
         githubHome.hidden = true;
       }
     }());
