@@ -1,78 +1,85 @@
-# Bishal Phuyal — Civil Engineering portfolio
+# Bishal Phuyal — portfolio site
 
-A lightweight personal portfolio built with semantic HTML, CSS, and vanilla JavaScript. It is designed for static GitHub Pages hosting and has no framework, build step, backend, package manifest, or runtime dependencies.
+A small static portfolio made with HTML, CSS, and vanilla JavaScript. It has no framework, build step, backend, or website dependencies. The repository is `Bishal-Phuyal/phuyalbishal`; the GitHub account username has not been verified, so do not assume a `username.github.io` address.
 
-## Current content and features
+## Preview on your computer
 
-- Confirmed identity and education: a Bachelor of Civil Engineering (BCE) student at Purwanchal Campus, Tribhuvan University (TU), Nepal.
-- Academic interests: water resources and irrigation; transportation and highway engineering; construction management; surveying; structural and foundation engineering.
-- Six confirmed tools: AutoCAD, ETABS, Total Station (TS), Theodolite, Python, and Microsoft Excel.
-- A completed 10-day survey camp involving field observation, traverse control and closure, Excel reduction, and AutoCAD plotting. The work is described as team-based; no camp year, location, map scale, or individual map authorship is claimed.
-- A designed, downloadable CV PDF using only owner-confirmed education, tools, interests, and survey-camp details.
-- A persistent theme preference, active section navigation, and a contact form with an email-draft fallback.
+Open a terminal in the repository folder and start a simple local web server.
 
-The project portfolio is intentionally unpublished until the owner can provide approved project materials. The survey camp remains in the Engineering Experience section only; no map, project report, unsupported outcome, or individual authorship claim is shown.
-
-## Repository structure
-
-```text
-.
-├── index.html             # Portfolio content, metadata, and JSON-LD
-├── 404.html               # GitHub Pages and custom-domain not-found page
-├── CNAME                  # Existing custom-domain declaration
-├── robots.txt             # Search-crawler rules
-├── sitemap.xml            # Canonical homepage URL
-├── css/style.css          # Responsive design tokens and page styles
-├── js/main.js             # Theme, active section, and form behavior
-├── assets/favicon.svg     # Local site icon
-└── assets/docs/           # Current CV PDF and placeholder note
-```
-
-## Local preview
-
-From the repository root, start Python's built-in static server:
+**macOS or Linux**
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Open <http://localhost:8000> and stop the server with Ctrl+C. No dependency installation or build is needed. This preview is not a substitute for testing on the deployed GitHub Pages hostname.
+**Windows**
 
-## Contact form configuration
+```powershell
+py -m http.server 8000
+```
 
-The form has two modes:
+Then open <http://localhost:8000> in your browser. Keep the terminal window open while previewing. Press Ctrl+C in that window to stop the server.
 
-1. **No service key (current state):** after valid form submission, JavaScript constructs a `mailto:` draft using the existing recipient and fills in the subject and message. The visitor must review and send it. The site does not send the draft or verify delivery. The visitor's browser/device must have an email handler configured. Typing into fields alone never navigates away.
-2. **Optional Web3Forms mode:** the form can post to `https://api.web3forms.com/submit` when an owner-supplied access key is set in the form's `data-web3forms-key` attribute in `index.html`. Obtain the key from the intended Web3Forms account and confirm its recipient settings there. A successful HTTP/provider response is reported as service acceptance, not guaranteed inbox delivery. If the service is unavailable or rejects a submission, the visitor is offered the email-draft fallback.
+## Replace example content with verified information
 
-No Web3Forms key has been supplied or configured, so provider submission is **not enabled or verified**. A static site's browser-visible provider key is public, not a secret; use only a provider-approved public form key. Never put a private account password or secret credential in this repository. The current `mailto:` recipient is not shown in visible page text, but is discoverable in the page source and is not private. The form collects only a visitor's name, email address, and message.
+The project titles are examples to confirm or replace, not claims that the work has been completed. Before publishing:
 
-Before enabling a provider, review its current privacy and spam-protection settings and update the visible form notice if the data recipient or handling changes. No backend endpoint, `/api/contact` fallback, automatic mail delivery, or third-party service is required for the current email-draft mode.
+1. Confirm which project topics describe real work. Replace or remove the example labels only after confirmation.
+2. Add only descriptions, methods, dates, tools, results, and measurements that Bishal verifies. Do not invent metrics or outcomes.
+3. Confirm software and equipment experience before changing “experience to confirm.” Do not add ratings, stars, or proficiency claims without approval.
+4. Add the university, education dates, survey-camp details, workshops, or certifications only after they are confirmed. Remove a section entry if it does not apply.
+5. Add only contact links and addresses Bishal has approved for public display. The surname-first form is “Phuyal, Bishal”; the display name is “Bishal Phuyal.”
+6. Review the wording and page in a browser before publishing. Remove internal editing notes that are not intended for visitors.
 
 ## CV
 
-`assets/docs/Bishal_Phuyal_CV.pdf` is the current designed CV download. It includes:
+The interactive web CV (`cv.html`) and downloadable single-column ATS PDF (`assets/docs/Bishal_Phuyal_CV.pdf`) are both active and linked from the Hero and Footer. Update both files together whenever new academic credentials, dates, or project work are confirmed.
 
-- BCE at Purwanchal Campus, Tribhuvan University, from 2080 BS (2023 AD) to present; no expected completion year is stated.
-- SEE (Grade 10), 2078 BS, and SLC (Grade 12, Science), 2080 BS, at Sainik Awasiya Mahavidyalaya, Dharan, Sunsari.
-- The six confirmed tools, the five stated academic interests, and the 10-day team survey-camp activities.
+## Contact form: Web3Forms
 
-The PDF omits email, phone, social links, grades, and unsupported claims. The portfolio URL is included as the contact route. Update the PDF only when the owner confirms additional details; never link `assets/docs/resume-placeholder.txt` as a résumé.
+The form is inactive while its configuration contains `YOUR_WEB3FORMS_ACCESS_KEY`. It does not send anything in that state.
 
-## Projects
+To configure it, first review Web3Forms' [installation instructions](https://docs.web3forms.com/getting-started/installation) and [privacy policy](https://web3forms.com/privacy), then:
 
-The project portfolio is intentionally blank/unpublished until approved project materials are available. The survey camp appears only under Engineering Experience and is not presented as a separate project. Add a future project only after the title, category, description, role/team attribution, methods, tools, evidence, and any outcomes are confirmed. Do not fill missing details with invented results. Team-created maps or drawings must be identified as collaborative work, not sole authorship, and should not be published without approval.
+1. Create a Web3Forms access key through their service.
+2. In `index.html`, replace the placeholder value in `data-web3forms-access-key="YOUR_WEB3FORMS_ACCESS_KEY"` with that access key.
+3. Preview the site, submit a test message yourself, and confirm that Web3Forms reports success before telling anyone the form works.
 
-## GitHub Pages and domain
+A Web3Forms access key is a **public form key**, not a private password. A key placed in a static website can be seen by visitors and may be reused by others. Never put an account password, private API secret, or other confidential credential in the page. When configured, the sender's name, email address, and message are sent to Web3Forms for processing and delivery; Web3Forms and its service providers may process submission and request information under their policies. The site includes a notice for visitors. Keep it accurate, collect only what is needed, and check the provider's current privacy terms before activating the form. The page reports success only when Web3Forms returns a successful response.
 
-The site is static and expects publishing from the repository root; there is no Express server, `package.json`, build output, or API backend in this repository. For GitHub Pages, select the desired source branch and root directory in the repository's Pages settings. These instructions do not change account settings or deploy the site.
+## Publish with GitHub Pages
 
-The existing root `CNAME` contains `phuyalbishal.com.np`. The canonical URL and sitemap use `https://phuyalbishal.com.np/`. A `CNAME` file alone does not prove the domain's DNS, registration, GitHub Pages association, or HTTPS certificate is active. Keep the file unchanged; verify the Pages status and registrar/DNS requirements before making any external changes. Do not modify DNS based on this README alone.
+The intended setup is GitHub Pages publishing from the existing repository's `main` branch and repository root; no build step is required.
 
-## SEO, accessibility, and maintenance
+1. Confirm you are working in the existing `Bishal-Phuyal/phuyalbishal` repository. Do not rename it or assume a GitHub username.
+2. In the repository, open **Settings → Pages**.
+3. Under the build and deployment settings, choose **Deploy from a branch**, select **main**, and choose the repository root (`/ (root)`). Save the setting.
+4. Wait for GitHub Pages to finish publishing, then open the address GitHub shows. The project-site address depends on the actual account owner; confirm it in GitHub rather than guessing it.
 
-The page includes a descriptive title and summary, canonical URL, Open Graph and Twitter metadata, and a conservative `Person` JSON-LD record. There is no owner-approved share image yet, so no made-up photo or social image is referenced. `robots.txt` and `sitemap.xml` use the existing canonical domain.
+Do not enable a custom domain until its registration and approval are complete and the DNS instructions below have been reviewed.
 
-The source uses native headings, landmarks, labeled form fields, keyboard focus styling, reduced-motion handling, high-contrast light/dark tokens, and a theme control. Static checks cannot verify rendered layout, screen-reader experience, or third-party form delivery; complete those checks in a browser-enabled environment before production approval.
+## Custom domain: `phuyalbishal.com.np`
 
-Keep personal facts and team attribution accurate. Do not add grades, dates, credentials, employment, unsupported tool proficiency, personal/contact links, or project outcomes without the owner's confirmation. No license has been selected.
+This is a checklist for a future setup, not a claim that the domain is registered or active. It does not change DNS or GitHub settings automatically.
+
+1. **Wait for domain registration and approval.** Check the official [`.np` registration portal](https://register.com.np/), its [FAQ](https://register.com.np/FAQs), and [terms](https://register.com.np/terms-and-conditions). Do not assume the registrar accepts a particular nameserver provider or that any application will be approved.
+2. **Confirm Cloudflare nameserver eligibility before changing nameservers.** Check with the `.np` registrar or its current instructions that it allows the assigned Cloudflare nameservers for this domain. Cloudflare's [full setup documentation](https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/) explains that Cloudflare assigns nameservers and that they must be entered at the registrar for a full setup. Do not change nameservers until the registrar confirms that this is allowed. Review the registrar's and Cloudflare's current DNSSEC guidance as well if DNSSEC is enabled.
+3. **Add the custom domain in GitHub Pages.** GitHub recommends adding the domain to the repository's Pages settings before configuring provider DNS, to reduce the risk of another site claiming an unverified domain. In the existing repository, open **Settings → Pages** and enter exactly `phuyalbishal.com.np`. The root `CNAME` file must remain unchanged and contain exactly that domain on one line. GitHub may maintain the CNAME when Pages settings are saved; verify the file rather than replacing it with a different hostname.
+4. **Prepare the Cloudflare DNS zone carefully, if the registrar permits the nameserver change.** Review existing records before moving DNS management. Copy and preserve unrelated records (for example, email and verification records); do not delete records just because they are not needed for GitHub Pages. Add the following standard GitHub Pages apex records with the name `@`:
+
+   | Type | Name | Value | Cloudflare proxy status during validation |
+   | --- | --- | --- | --- |
+   | A | `@` | `185.199.108.153` | DNS only |
+   | A | `@` | `185.199.109.153` | DNS only |
+   | A | `@` | `185.199.110.153` | DNS only |
+   | A | `@` | `185.199.111.153` | DNS only |
+   | AAAA | `@` | `2606:50c0:8000::153` | DNS only |
+   | AAAA | `@` | `2606:50c0:8001::153` | DNS only |
+   | AAAA | `@` | `2606:50c0:8002::153` | DNS only |
+   | AAAA | `@` | `2606:50c0:8003::153` | DNS only |
+
+   “DNS only” is Cloudflare's gray-cloud setting: it publishes the DNS answer without proxying the website traffic. Keep these records DNS-only while validating GitHub Pages. Cloudflare explains the difference in its [proxy status guide](https://developers.cloudflare.com/dns/proxy-status/). GitHub's [custom-domain DNS guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) lists the official record values. Do not add a `www` record unless a separate `www` setup is intentionally chosen.
+5. **Wait for GitHub's checks.** In **Settings → Pages**, wait until GitHub's DNS check and HTTPS certificate status indicate readiness. The timing can vary; do not rely on a fixed propagation promise. If a check fails, compare the records with GitHub's [custom-domain troubleshooting guidance](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/troubleshooting-custom-domains-and-github-pages) and Cloudflare's documentation.
+6. **Enable Enforce HTTPS only after GitHub indicates HTTPS is ready.** Use **Settings → Pages → Enforce HTTPS** after the certificate check succeeds. See GitHub's [HTTPS guidance](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https).
+
+This README does not guess whether the `.np` registrar will accept Cloudflare nameservers, and DNS configuration should be done only after checking the current registrar requirements.
