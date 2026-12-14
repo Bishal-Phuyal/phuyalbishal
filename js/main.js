@@ -113,99 +113,22 @@
   const year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 
-  const contactForm = document.getElementById('contact-form');
+  const copyEmailButton = document.getElementById('copy-email');
   const contactStatus = document.getElementById('contact-status');
-  const submitButton = document.getElementById('contact-submit');
-  const fallbackLink = document.getElementById('contact-fallback');
-
-  function createDraftUrl(form) {
-    const action = form.getAttribute('action') || '';
-    const recipient = action.replace(/^mailto:/i, '').split('?')[0];
-    if (!action.toLowerCase().startsWith('mailto:') || !recipient) return null;
-    const data = new FormData(form);
-    const name = String(data.get('name') || '').trim();
-    const email = String(data.get('email') || '').trim();
-    const message = String(data.get('message') || '').trim();
-    const subject = 'Portfolio contact from ' + name;
-    const body = 'Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message;
-    return 'mailto:' + recipient + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  }
-
-  function openEmailDraft(form) {
-    const url = createDraftUrl(form);
-    if (!url) {
-      if (contactStatus) contactStatus.textContent = 'The email draft could not be prepared. Please try again later.';
-      return;
+  const emailValue = document.getElementById('copy-email-value');
+  copyEmailButton?.addEventListener('click', async () => {
+    const email = emailValue?.textContent?.trim();
+    if (!email || !contactStatus) return;
+    try {
+      await navigator.clipboard.writeText(email);
+      contactStatus.textContent = 'Email address copied. Paste it into your preferred email app.';
+    } catch (_) {
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(emailValue);
+      selection?.removeAllRanges();
+      selection?.addRange(range);
+      contactStatus.textContent = 'Select and copy the highlighted email address.';
     }
-    if (contactStatus) contactStatus.textContent = 'Opening your email app. Review the draft and send it there.';
-    window.location.href = url;
-  }
-
-  if (contactForm && contactStatus && submitButton) {
-    const required = [
-      ['contact-name', 'Please enter your name.'],
-      ['contact-email', 'Please enter your email address.'],
-      ['contact-message', 'Please enter a message.']
-    ];
-    required.forEach(([id]) => {
-      document.getElementById(id)?.addEventListener('input', (event) => event.currentTarget.setCustomValidity(''));
-    });
-
-    contactForm.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      if (submitButton.disabled || !contactForm.reportValidity()) return;
-      const missing = required.find(([id]) => !document.getElementById(id).value.trim());
-      if (missing) {
-        const field = document.getElementById(missing[0]);
-        field.setCustomValidity(missing[1]);
-        field.reportValidity();
-        return;
-      }
-      if (fallbackLink) fallbackLink.hidden = true;
-      const data = new FormData(contactForm);
-      if (String(data.get('company') || '').trim()) {
-        contactStatus.textContent = 'This submission could not be accepted.';
-        return;
-      }
-
-      const key = (contactForm.dataset.web3formsKey || '').trim();
-      if (!key) {
-        openEmailDraft(contactForm);
-        return;
-      }
-
-      submitButton.disabled = true;
-      submitButton.innerHTML = 'Sending…';
-      contactStatus.textContent = 'Submitting your message…';
-      const payload = new FormData(contactForm);
-      payload.set('access_key', key);
-      payload.set('subject', 'Portfolio contact from ' + String(data.get('name') || '').trim());
-      payload.delete('company');
-
-      try {
-        const response = await fetch('https://api.web3forms.com/submit', {
-          method: 'POST',
-          body: payload,
-          headers: { Accept: 'application/json' },
-          signal: AbortSignal.timeout(15000)
-        });
-        const result = await response.json();
-        if (!response.ok || !result.success) throw new Error('Form service rejected the submission.');
-        contactForm.reset();
-        contactStatus.textContent = 'Your message was accepted by the form service. Thank you.';
-      } catch (_) {
-        const draft = createDraftUrl(contactForm);
-        if (fallbackLink && draft) {
-          fallbackLink.href = draft;
-          fallbackLink.hidden = false;
-          contactStatus.textContent = 'The form service was unavailable. You can use the email draft instead.';
-        } else {
-          contactStatus.textContent = 'The form service was unavailable. Please use the email link on this page.';
-        }
-      } finally {
-        submitButton.disabled = false;
-        submitButton.innerHTML = 'Send a message <span aria-hidden="true">↗</span>';
-      }
-    });
-  }
+  });
 })();
