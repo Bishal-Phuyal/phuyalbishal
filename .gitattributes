@@ -1,0 +1,6 @@
+# Keep generated and photographic assets out of text-based diffs.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
