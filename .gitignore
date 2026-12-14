@@ -1,0 +1,11 @@
+# Local tooling and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Local-only configuration and credentials
+.env
+.env.*
+!.env.example
+js/config.local.js
