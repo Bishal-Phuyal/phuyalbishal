@@ -121,14 +121,14 @@
     if (!email || !contactStatus) return;
     try {
       await navigator.clipboard.writeText(email);
-      contactStatus.textContent = 'Email address copied. Paste it into your preferred email app.';
+      contactStatus.textContent = 'Copied. Paste this address into Gmail or your preferred email service.';
     } catch (_) {
       const selection = window.getSelection();
       const range = document.createRange();
       range.selectNodeContents(emailValue);
       selection?.removeAllRanges();
       selection?.addRange(range);
-      contactStatus.textContent = 'Select and copy the highlighted email address.';
+      contactStatus.textContent = 'Email selected. Press Ctrl+C to copy, then paste it into your email service.';
     }
   });
 })();
