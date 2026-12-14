@@ -316,3 +316,37 @@ img { display: block; max-width: 100%; }
 .contact-direct-line { display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap; padding-top:18px; border-top:1px solid var(--line); }
 .contact-direct-line > span { color:var(--ink); font:500 14px var(--display); }
 .copy-status { color:var(--muted); font-size:10px; }
+
+
+/* Final visual correction: consistent lavender-blue palette and predictable alignment */
+:root { --accent:#a99aff; --blue:#8fc4f2; --accent-ink:#101323; }
+:root[data-theme="light"] { --accent:#6553b7; --blue:#356eaa; --accent-ink:#fff; }
+.cv-card { background:linear-gradient(118deg,#b9adff 0%,#9dc8ef 100%); color:#15172a; }
+.cv-card .eyebrow { color:rgba(21,23,42,.72); }
+.cv-card h2 em { color:#46558d; }
+.cv-card p:not(.eyebrow) { color:rgba(21,23,42,.78); }
+.button-dark { background:#202744; color:#fff; }
+.button-dark:hover { background:#303d68; }
+.cv-watermark { color:rgba(32,39,68,.08); }
+.map-panel { background:#e8eaf4; color:#252b43; }
+.map-trigger { aspect-ratio:1.35 / 1; background:#e8eaf4; }
+.map-trigger img { object-fit:cover; object-position:center; transform:scale(1.22); }
+.map-trigger:hover img { transform:scale(1.27); }
+.map-caption { color:#59627c; }
+.portrait-frame { background:transparent; border:0; box-shadow:none; }
+.portrait-frame img { background:transparent; object-fit:contain; }
+.portrait-stamp { display:none; }
+.visual-caption { display:none !important; }
+.section-title-row { align-items:flex-end; }
+.section-title-row > div { flex:1 1 auto; min-width:0; }
+.section-aside { flex:0 1 280px; }
+.education-card { grid-template-columns:112px minmax(0,1fr) minmax(180px,220px); }
+.contact-email { cursor:text; border-bottom:0; padding:0; user-select:text; }
+@media (max-width:680px) {
+  .map-trigger { aspect-ratio:1.2 / 1; }
+  .map-trigger img { transform:scale(1.2); }
+  .section-title-row { display:block; }
+  .section-aside { max-width:100%; }
+  .education-card { grid-template-columns:minmax(0,1fr); }
+  .hero-visual { width:min(78%,360px); padding:0; }
+}
