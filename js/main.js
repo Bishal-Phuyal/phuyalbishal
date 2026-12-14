@@ -3,132 +3,178 @@
 
   const root = document.documentElement;
   const themeButton = document.getElementById('theme-toggle');
-  const themeLabel = themeButton?.querySelector('.theme-label');
   const storageKey = 'bishal-phuyal-theme';
-  const systemTheme = window.matchMedia?.('(prefers-color-scheme: dark)');
+  const systemTheme = window.matchMedia
+    ? window.matchMedia('(prefers-color-scheme: dark)')
+    : { matches: false };
   let manualTheme = null;
 
-  const currentTheme = () => root.dataset.theme || (systemTheme?.matches ? 'dark' : 'light');
+  function currentTheme() {
+    return root.dataset.theme || (systemTheme.matches ? 'dark' : 'light');
+  }
 
-  function syncThemeButton() {
+  function updateThemeButton() {
     if (!themeButton) return;
-    const dark = currentTheme() === 'dark';
-    themeButton.setAttribute('aria-pressed', String(dark));
-    themeButton.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
-    if (themeLabel) themeLabel.textContent = dark ? 'Light' : 'Dark';
+    themeButton.setAttribute('aria-pressed', String(currentTheme() === 'dark'));
+    themeButton.removeAttribute('disabled');
   }
 
   try {
-    const saved = localStorage.getItem(storageKey);
-    if (saved === 'light' || saved === 'dark') {
-      manualTheme = saved;
-      root.dataset.theme = saved;
+    const savedTheme = window.localStorage.getItem(storageKey);
+    if (savedTheme === 'light' || savedTheme === 'dark') {
+      manualTheme = savedTheme;
+      root.dataset.theme = savedTheme;
     }
-  } catch (_) {}
+  } catch (error) {
+    // Storage can be unavailable; theme switching remains available this visit.
+  }
 
-  syncThemeButton();
-  themeButton?.addEventListener('click', () => {
-    const next = currentTheme() === 'dark' ? 'light' : 'dark';
-    manualTheme = next;
-    root.dataset.theme = next;
-    syncThemeButton();
-    try { localStorage.setItem(storageKey, next); } catch (_) {}
-  });
+  if (themeButton) {
+    updateThemeButton();
+    themeButton.addEventListener('click', () => {
+      const nextTheme = currentTheme() === 'dark' ? 'light' : 'dark';
+      manualTheme = nextTheme;
+      root.dataset.theme = nextTheme;
+      updateThemeButton();
 
-  systemTheme?.addEventListener?.('change', () => {
-    if (manualTheme === null) syncThemeButton();
-  });
+      try {
+        window.localStorage.setItem(storageKey, nextTheme);
+      } catch (error) {
+        // Keep the selected theme for this visit when storage is blocked.
+      }
+    });
+  }
 
-  const navToggle = document.getElementById('nav-toggle');
-  const navPanel = document.getElementById('primary-navigation');
+  if (typeof systemTheme.addEventListener === 'function') {
+    systemTheme.addEventListener('change', () => {
+      if (manualTheme === null) updateThemeButton();
+    });
+  } else if (typeof systemTheme.addListener === 'function') {
+    systemTheme.addListener(() => {
+      if (manualTheme === null) updateThemeButton();
+    });
+  }
+
   const navLinks = [...document.querySelectorAll('.nav-list a[href^="#"]')];
+  const navTargets = navLinks
+    .map((link) => document.querySelector(link.getAttribute('href')))
+    .filter(Boolean);
 
-  function closeMenu(returnFocus = false) {
-    if (!navToggle || !navPanel) return;
-    navPanel.classList.remove('is-open');
-    navToggle.setAttribute('aria-expanded', 'false');
-    navToggle.setAttribute('aria-label', 'Open navigation');
-    if (returnFocus) navToggle.focus();
+  if ('IntersectionObserver' in window && navTargets.length) {
+    const navObserver = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        for (const link of navLinks) link.removeAttribute('aria-current');
+        const activeLink = navLinks.find((link) => link.hash === `#${entry.target.id}`);
+        if (activeLink) activeLink.setAttribute('aria-current', 'location');
+      }
+    }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+
+    navTargets.forEach((target) => navObserver.observe(target));
   }
 
-  navToggle?.addEventListener('click', () => {
-    const opening = navToggle.getAttribute('aria-expanded') !== 'true';
-    navToggle.setAttribute('aria-expanded', String(opening));
-    navToggle.setAttribute('aria-label', opening ? 'Close navigation' : 'Open navigation');
-    navPanel?.classList.toggle('is-open', opening);
-  });
-
-  navLinks.forEach((link) => link.addEventListener('click', () => closeMenu()));
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') closeMenu(true);
-  });
-  document.addEventListener('click', (event) => {
-    if (navPanel?.classList.contains('is-open') && !event.target.closest('.header-inner')) closeMenu();
-  });
-  window.addEventListener('resize', () => {
-    if (window.innerWidth > 680) closeMenu();
-  }, { passive: true });
-
-  const sections = navLinks.map((link) => document.querySelector(link.hash)).filter(Boolean);
-  if ('IntersectionObserver' in window && sections.length) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        navLinks.forEach((link) => link.removeAttribute('aria-current'));
-        const active = navLinks.find((link) => link.hash === '#' + entry.target.id);
-        active?.setAttribute('aria-current', 'location');
-      });
-    }, { rootMargin: '-25% 0px -65% 0px', threshold: 0 });
-    sections.forEach((section) => observer.observe(section));
-  }
-
-  const progress = document.getElementById('reading-progress');
-  let ticking = false;
-  function updateProgress() {
-    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-    const percent = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
-    if (progress) progress.style.width = Math.min(100, Math.max(0, percent)) + '%';
-    ticking = false;
-  }
-  window.addEventListener('scroll', () => {
-    if (!ticking) {
-      window.requestAnimationFrame(updateProgress);
-      ticking = true;
-    }
-  }, { passive: true });
-  updateProgress();
-
-  const lightbox = document.getElementById('map-lightbox');
-  const mapTrigger = document.getElementById('map-trigger');
-  const lightboxClose = lightbox?.querySelector('.lightbox-close');
-  mapTrigger?.addEventListener('click', () => {
-    if (typeof lightbox?.showModal === 'function') lightbox.showModal();
-  });
-  lightboxClose?.addEventListener('click', () => lightbox?.close());
-  lightbox?.addEventListener('click', (event) => {
-    if (event.target === lightbox) lightbox.close();
-  });
-  lightbox?.addEventListener('close', () => mapTrigger?.focus());
-
-  const year = document.getElementById('year');
-  if (year) year.textContent = String(new Date().getFullYear());
-
-  const copyEmailButton = document.getElementById('copy-email');
+  const contactForm = document.getElementById('contact-form');
   const contactStatus = document.getElementById('contact-status');
-  const emailValue = document.getElementById('copy-email-value');
-  copyEmailButton?.addEventListener('click', async () => {
-    const email = emailValue?.textContent?.trim();
-    if (!email || !contactStatus) return;
-    try {
-      await navigator.clipboard.writeText(email);
-      contactStatus.textContent = 'Copied. Paste this address into Gmail or your preferred email service.';
-    } catch (_) {
-      const selection = window.getSelection();
-      const range = document.createRange();
-      range.selectNodeContents(emailValue);
-      selection?.removeAllRanges();
-      selection?.addRange(range);
-      contactStatus.textContent = 'Email selected. Press Ctrl+C to copy, then paste it into your email service.';
+  const submitButton = document.getElementById('contact-submit');
+  const fallbackLink = document.getElementById('contact-fallback');
+
+  function createDraftUrl(form) {
+    const action = form.getAttribute('action') || '';
+    const recipient = action.replace(/^mailto:/i, '').split('?')[0];
+    if (!action.toLowerCase().startsWith('mailto:') || !recipient) return null;
+
+    const formData = new FormData(form);
+    const name = String(formData.get('name') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const message = String(formData.get('message') || '').trim();
+    const subject = `Portfolio contact from ${name}`;
+    const body = `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
+    return `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  }
+
+  function openEmailDraft(form) {
+    const draftUrl = createDraftUrl(form);
+    if (!draftUrl) {
+      contactStatus.textContent = 'The email draft could not be prepared. Please try again later.';
+      return;
     }
-  });
+
+    contactStatus.textContent = 'Opening your email app with a prefilled draft. Review it and send it there; this site cannot confirm delivery.';
+    window.location.href = draftUrl;
+  }
+
+  if (contactForm && contactStatus && submitButton) {
+    const requiredFields = [
+      { id: 'contact-name', message: 'Enter your name.' },
+      { id: 'contact-email', message: 'Enter your email address.' },
+      { id: 'contact-message', message: 'Enter a message.' }
+    ];
+    requiredFields.forEach(({ id }) => {
+      document.getElementById(id)?.addEventListener('input', (event) => event.currentTarget.setCustomValidity(''));
+    });
+
+    contactForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (!contactForm.reportValidity() || submitButton.disabled) return;
+      const emptyField = requiredFields.find(({ id }) => !document.getElementById(id).value.trim());
+      if (emptyField) {
+        const field = document.getElementById(emptyField.id);
+        field.setCustomValidity(emptyField.message);
+        field.reportValidity();
+        return;
+      }
+      if (fallbackLink) fallbackLink.hidden = true;
+
+      const formData = new FormData(contactForm);
+      if (String(formData.get('company') || '').trim()) {
+        contactStatus.textContent = 'This submission could not be accepted. Please review the form and try again.';
+        return;
+      }
+
+      const accessKey = contactForm.dataset.web3formsKey.trim();
+      if (!accessKey) {
+        openEmailDraft(contactForm);
+        return;
+      }
+
+      submitButton.disabled = true;
+      submitButton.textContent = 'Preparing message…';
+      contactStatus.textContent = 'Submitting your message to the configured form service…';
+
+      const requestData = new FormData(contactForm);
+      requestData.set('access_key', accessKey);
+      requestData.set('subject', `Portfolio contact from ${String(formData.get('name') || '').trim()}`);
+      requestData.delete('company');
+
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: requestData,
+          headers: { Accept: 'application/json' },
+          signal: AbortSignal.timeout(15000)
+        });
+        const result = await response.json();
+
+        if (!response.ok || !result.success) {
+          throw new Error('The configured service did not accept this message.');
+        }
+
+        contactForm.reset();
+        contactStatus.textContent = 'The form service accepted your message. Email delivery depends on that service; this site cannot independently confirm delivery.';
+      } catch (error) {
+        const draftUrl = createDraftUrl(contactForm);
+        if (fallbackLink && draftUrl) {
+          fallbackLink.href = draftUrl;
+          fallbackLink.hidden = false;
+          fallbackLink.focus();
+          contactStatus.textContent = 'The form service could not be reached or did not accept the message. Use the link to open a prefilled draft, then review and send it.';
+        } else {
+          contactStatus.textContent = 'The form service could not be reached or did not accept the message, and the email-draft fallback is unavailable.';
+        }
+      } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = 'Prepare message';
+      }
+    });
+  }
 })();
