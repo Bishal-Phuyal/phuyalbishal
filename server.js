@@ -71,22 +71,6 @@ app.get('/index.html', (_req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
 
-app.get(['/fieldwork', '/fieldwork.html'], (_req, res) => {
-  res.sendFile(path.join(__dirname, 'fieldwork.html'));
-});
-
-app.get(['/skills', '/skills.html'], (_req, res) => {
-  res.sendFile(path.join(__dirname, 'skills.html'));
-});
-
-app.get(['/education', '/education.html'], (_req, res) => {
-  res.sendFile(path.join(__dirname, 'education.html'));
-});
-
-app.get(['/contact', '/contact.html'], (_req, res) => {
-  res.sendFile(path.join(__dirname, 'contact.html'));
-});
-
 app.get(['/cv', '/cv.html'], (_req, res) => {
   res.sendFile(path.join(__dirname, 'cv.html'));
 });
