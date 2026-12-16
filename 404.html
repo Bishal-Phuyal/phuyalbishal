@@ -8,7 +8,7 @@
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
   <script>
     (() => {
       try {
@@ -22,30 +22,29 @@
   <style>
     :root {
       color-scheme: dark;
-      --bg: #090a0f;
-      --surface: #11131c;
-      --ink: #f2f3f8;
-      --muted: #989fb6;
-      --border: #232738;
-      --border-strong: #373d56;
-      --accent: #b8c0ff;
-      --accent-ink: #090a0f;
-      --focus: #c7d2fe;
-      --font-display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
-      --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --bg: #0b111c;
+      --surface: #111927;
+      --ink: #eef1f6;
+      --muted: #9aa7ba;
+      --border: rgba(238, 241, 246, 0.09);
+      --border-strong: rgba(238, 241, 246, 0.19);
+      --accent: #8fa6cb;
+      --accent-ink: #0b111c;
+      --focus: #abc0e0;
+      --font-sans: "Inter", system-ui, -apple-system, sans-serif;
       --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
     }
     :root[data-theme="light"] {
       color-scheme: light;
-      --bg: #f6f6fa;
+      --bg: #f5f6f8;
       --surface: #ffffff;
-      --ink: #0e1018;
-      --muted: #545a70;
-      --border: #dadce8;
-      --border-strong: #aeb4ca;
-      --accent: #2a306b;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: rgba(15, 23, 42, 0.1);
+      --border-strong: rgba(15, 23, 42, 0.2);
+      --accent: #2c4a75;
       --accent-ink: #ffffff;
-      --focus: #4f58b8;
+      --focus: #1e3557;
     }
     * { box-sizing: border-box; }
     body {
@@ -64,20 +63,22 @@
       width: min(100%, 38rem);
       padding: clamp(1.75rem, 5vw, 3rem);
       border: 1px solid var(--border);
-      border-radius: 4px;
+      border-radius: 2px;
       background: var(--surface);
     }
     .kicker {
       margin: 0 0 0.5rem;
       color: var(--accent);
       font-family: var(--font-mono);
-      font-size: 0.85rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
     }
     h1 {
       margin: 0 0 0.75rem;
-      font-family: var(--font-display);
-      font-size: clamp(1.9rem, 4.5vw, 2.5rem);
-      font-weight: 700;
+      font-family: var(--font-sans);
+      font-size: clamp(1.85rem, 4.2vw, 2.45rem);
+      font-weight: 600;
       letter-spacing: -0.03em;
       line-height: 1.1;
     }
