@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bishal Phuyal — Civil Engineering &amp; Geomatics Portfolio</title>
+  <title>Bishal Phuyal — Civil Engineering &amp; Surveying Portfolio</title>
   <meta name="description" content="Bishal Phuyal — Civil Engineering undergraduate at IOE, Purwanchal Campus, Tribhuvan University. Topographic surveying, 1:500 AutoCAD 2D drafting, MS Excel estimation, and Python/C programming.">
   <link rel="canonical" href="https://phuyalbishal.com.np/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bishal Phuyal — Civil Engineering &amp; Geomatics Portfolio">
+  <meta property="og:title" content="Bishal Phuyal — Civil Engineering &amp; Surveying Portfolio">
   <meta property="og:description" content="Civil Engineering undergraduate from Itahari, Nepal — 10-day survey camp case study, 1:500 AutoCAD topographic map, Total Station &amp; Theodolite fieldwork, and Excel estimation.">
   <meta property="og:image" content="https://phuyalbishal.com.np/assets/images/survey-camp-topographic-map.png">
   <meta property="og:url" content="https://phuyalbishal.com.np/">
-  <meta name="theme-color" content="#090a0e">
+  <meta name="theme-color" content="#0a0c14">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -34,6 +34,10 @@
         {
           "@type": "EducationalOrganization",
           "name": "Institute of Engineering (IOE), Purwanchal Campus, Tribhuvan University"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "Shree Sainik Awasiya Mahavidyalaya"
         }
       ],
       "knowsAbout": [
@@ -42,7 +46,11 @@
         "AutoCAD 2D",
         "MS Excel",
         "Python",
-        "C Programming"
+        "C Programming",
+        "1:500 topographic mapping",
+        "Closed-traverse surveying",
+        "Bowditch's rule",
+        "Quantity estimation"
       ]
     }
   </script>
@@ -62,789 +70,487 @@
 <body>
   <a class="skip-link" href="#top">Skip to main content</a>
 
-  <!-- STICKY 3-ZONE SWISS HEADER -->
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand-cell">
-        <a href="#top" class="brand-name">Bishal Phuyal</a>
-      </div>
+  <!-- MINIMAL TOP NAVIGATION -->
+  <header class="nav">
+    <div class="wrap nav-bar">
+      <a href="./" class="brand">Bishal Phuyal</a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#fieldwork" class="nav-link">Fieldwork</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#education" class="nav-link">Education</a>
-        <a href="#contact" class="nav-link">Contact</a>
+        <a href="./" class="nav-link">Home</a>
+        <a href="./fieldwork.html" class="nav-link">Fieldwork</a>
+        <a href="./skills.html" class="nav-link">Skills</a>
+        <a href="./education.html" class="nav-link">Education</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
         <a href="./cv.html" class="nav-link">CV</a>
       </nav>
 
-      <div class="nav-actions">
-        <button type="button" class="btn btn-outline btn-sm mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+      <div class="nav-actions" style="display:flex;align-items:center;gap:var(--s3);flex-shrink:0;">
         <button type="button" class="theme-switch-toggle" data-theme-toggle role="switch" aria-checked="false" aria-label="Toggle dark and light theme" title="Toggle dark and light theme">
           <span class="theme-opt" data-opt="dark" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
           </span>
           <span class="theme-switch-track" aria-hidden="true"><span class="theme-switch-thumb"></span></span>
           <span class="theme-opt" data-opt="light" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
           </span>
         </button>
+        <button type="button" class="nav-mobile-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
       </div>
     </div>
 
-    <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
-      <div class="mobile-drawer-inner">
-        <div class="mobile-drawer-links">
-          <a href="#fieldwork" data-mobile-link>Fieldwork</a>
-          <a href="#skills" data-mobile-link>Skills</a>
-          <a href="#education" data-mobile-link>Education</a>
-          <a href="#contact" data-mobile-link>Contact</a>
-          <a href="./cv.html" data-mobile-link>CV</a>
-        </div>
-        <div class="mobile-drawer-footer">
-          <button type="button" class="btn btn-outline btn-sm" id="mobileCvBtn">Preview CV Modal</button>
-          <a href="./assets/docs/Bishal_Phuyal_CV.pdf" download="Bishal_Phuyal_CV.pdf" class="btn btn-primary btn-sm">Download CV &darr;</a>
-        </div>
+    <!-- Mobile drawer -->
+    <nav id="mobileDrawer" class="nav-mobile" aria-label="Mobile Navigation" hidden>
+      <a href="./" data-mobile-link class="nav-link" style="padding:var(--s3) var(--s4);font-size:0.95rem;">Home</a>
+      <a href="./fieldwork.html" data-mobile-link class="nav-link" style="padding:var(--s3) var(--s4);font-size:0.95rem;">Fieldwork</a>
+      <a href="./skills.html" data-mobile-link class="nav-link" style="padding:var(--s3) var(--s4);font-size:0.95rem;">Skills</a>
+      <a href="./education.html" data-mobile-link class="nav-link" style="padding:var(--s3) var(--s4);font-size:0.95rem;">Education</a>
+      <a href="./contact.html" data-mobile-link class="nav-link" style="padding:var(--s3) var(--s4);font-size:0.95rem;">Contact</a>
+      <a href="./cv.html" data-mobile-link class="nav-link" style="padding:var(--s3) var(--s4);font-size:0.95rem;">CV</a>
+      <div style="margin-top:var(--s3);display:flex;gap:var(--s2);flex-wrap:wrap;">
+        <a href="https://github.com/Bishal-Phuyal" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub</a>
+        <a href="./cv.html" class="btn btn-primary btn-sm">View CV &darr;</a>
       </div>
     </nav>
   </header>
 
-  <!-- MAIN SWISS ARCHITECTURAL GRID -->
-  <main class="swiss-wrapper" id="top">
-    <div class="hero-meta-strip mono">
-      <span>Civil Engineering Undergraduate · Tribhuvan University</span>
-      <span>Residence: Itahari, Nepal · Campus: Dharan</span>
-    </div>
+  <!-- MAIN -->
+  <main class="wrap" id="top">
 
-    <!-- HERO SECTION -->
-    <section class="grid-12 hero-section" aria-labelledby="heroTitle">
-      <svg class="hero-constellation" viewBox="0 0 1400 620" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <g stroke="currentColor" stroke-width="1" opacity="0.18">
-          <polyline points="40,120 210,70 370,190 540,95 720,210 910,85 1120,165 1340,75" />
-          <polyline points="85,360 260,260 440,390 650,285 830,410 1040,295 1260,420 1380,310" />
-          <polyline points="140,560 330,480 520,565 740,465 950,555 1170,475 1350,545" />
-          <line x1="210" y1="70" x2="260" y2="260" />
-          <line x1="370" y1="190" x2="260" y2="260" />
-          <line x1="370" y1="190" x2="440" y2="390" />
-          <line x1="540" y1="95" x2="650" y2="285" />
-          <line x1="720" y1="210" x2="650" y2="285" />
-          <line x1="720" y1="210" x2="830" y2="410" />
-          <line x1="910" y1="85" x2="1040" y2="295" />
-          <line x1="1120" y1="165" x2="1040" y2="295" />
-          <line x1="1120" y1="165" x2="1260" y2="420" />
-          <line x1="260" y1="260" x2="330" y2="480" />
-          <line x1="440" y1="390" x2="330" y2="480" />
-          <line x1="440" y1="390" x2="520" y2="565" />
-          <line x1="650" y1="285" x2="740" y2="465" />
-          <line x1="830" y1="410" x2="740" y2="465" />
-          <line x1="830" y1="410" x2="950" y2="555" />
-          <line x1="1040" y1="295" x2="1170" y2="475" />
-          <line x1="1260" y1="420" x2="1170" y2="475" />
-          <line x1="40" y1="120" x2="85" y2="360" />
-          <line x1="85" y1="360" x2="140" y2="560" />
-          <line x1="1340" y1="75" x2="1380" y2="310" />
-        </g>
-        <g fill="currentColor" opacity="0.34">
-          <circle cx="210" cy="70" r="2.5" />
-          <circle cx="370" cy="190" r="2.5" />
-          <circle cx="540" cy="95" r="2.5" />
-          <circle cx="720" cy="210" r="2.5" />
-          <circle cx="910" cy="85" r="2.5" />
-          <circle cx="1120" cy="165" r="2.5" />
-          <circle cx="260" cy="260" r="2.5" />
-          <circle cx="440" cy="390" r="2.5" />
-          <circle cx="650" cy="285" r="2.5" />
-          <circle cx="830" cy="410" r="2.5" />
-          <circle cx="1040" cy="295" r="2.5" />
-          <circle cx="1260" cy="420" r="2.5" />
-          <circle cx="330" cy="480" r="2.5" />
-          <circle cx="740" cy="465" r="2.5" />
-          <circle cx="950" cy="555" r="2.5" />
-          <circle cx="1170" cy="475" r="2.5" />
-        </g>
-      </svg>
+    <!-- HERO — large editorial composition -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="grid" style="grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);gap:var(--s12);align-items:center;">
 
-      <div class="col-span-7 cell-pad hero-left">
-        <p class="hero-kicker mono">Available for Internships &amp; Survey Assignments · Itahari, Nepal</p>
-
-        <h1 class="hero-title" id="heroTitle">
-          Precision <span class="accent-word">field</span> surveying &amp; <span class="accent-word">civil engineering</span> design.
-        </h1>
-
-        <p class="hero-lead">
-          Civil engineering undergraduate at <strong>IOE, Purwanchal Campus</strong> combining hands-on <strong>Total Station &amp; Theodolite</strong> traverse control from a 10-day survey camp with <strong>1:500 AutoCAD</strong> topographic drafting, <strong>MS Excel</strong> quantity estimation, and foundational <strong>Python &amp; C</strong> programming.
-        </p>
-
-        <div class="hero-cta-row">
-          <a href="#fieldwork" class="btn btn-pill-glow">
-            <span>Explore Fieldwork</span>
-            <span aria-hidden="true">&rarr;</span>
-          </a>
-          <button type="button" class="btn btn-outline" id="heroCvBtn">
-            <span>View CV</span>
-            <span class="mono">&nearr;</span>
-          </button>
-          <a href="https://github.com/Bishal-Phuyal" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-            <span>GitHub</span>
-            <span class="mono">&nearr;</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Right Cutout Portrait with Faceted Contour Outline -->
-      <div class="col-span-5 hero-aside">
-        <div class="hero-portrait-stage">
-          <svg class="hero-portrait-frame-svg" viewBox="0 0 380 460" fill="none" aria-hidden="true">
-            <polygon
-              points="190,14 274,38 326,120 356,245 344,395 322,446 58,446 36,395 24,245 58,118 112,38"
-              stroke="currentColor"
-              stroke-width="1.5"
-              opacity="0.28"
-            />
-          </svg>
-          <div class="hero-portrait-frame">
-            <img
-              src="./src/assets/images/bishal_profile_cutout.png"
-              alt="Portrait of Bishal Phuyal, Civil Engineering undergraduate"
-              width="896"
-              height="1200"
-              referrerpolicy="no-referrer"
-            >
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT MYSELF DOSSIER STRIP -->
-    <section class="about-strip" aria-label="About myself">
-      <div class="about-strip-label">
-        <span class="dossier-heading mono">About Myself</span>
-      </div>
-      <div class="about-strip-grid">
-        <div class="about-cell">
-          <span class="k">Name</span>
-          <span class="v">Bishal Phuyal</span>
-        </div>
-        <div class="about-cell">
-          <span class="k">Address</span>
-          <span class="v">Itahari, Nepal</span>
-        </div>
-        <div class="about-cell">
-          <span class="k">Campus</span>
-          <span class="v">IOE, Purwanchal Campus (TU)</span>
-        </div>
-        <div class="about-cell">
-          <span class="k">Focus</span>
-          <span class="v">Surveying, CAD &amp; Estimation</span>
-        </div>
-        <div class="about-cell">
-          <span class="k">Degree Track</span>
-          <span class="v">B.E. Civil Engineering</span>
-        </div>
-        <div class="about-cell">
-          <span class="k">Email</span>
-          <span class="v"><a href="mailto:bishal1phuyal@gmail.com">bishal1phuyal@gmail.com</a></span>
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURED FIELDWORK CASE STUDY -->
-    <section id="fieldwork" aria-labelledby="fieldworkTitle">
-      <div class="section-header">
-        <div class="sec-index">Fieldwork</div>
-        <div class="sec-title-wrap">
-          <h2 class="sec-title" id="fieldworkTitle">10-Day Engineering Survey Camp <span class="editorial-emphasis">Topographic Mapping</span></h2>
-        </div>
-        <div class="sec-meta mono">
-          IOE Purwanchal Campus, Dharan<br>
-          2025
-        </div>
-      </div>
-
-      <div class="survey-spec-strip" aria-label="Survey camp key parameters">
-        <div class="spec-item">
-          <div class="mono spec-k">Base Map</div>
-          <div class="spec-val">1:500 <span>CAD</span></div>
-        </div>
-        <div class="spec-item">
-          <div class="mono spec-k">Field Camp</div>
-          <div class="spec-val">10 <span>Days</span></div>
-        </div>
-      </div>
-
-      <div class="grid-12">
-        <!-- Left 5 Cols: 4-Stage Interactive Workflow -->
-        <div class="col-span-5 cell-border-r stage-tabs" id="fieldworkStages" aria-label="Survey camp stages">
-          <button type="button" class="stage-tab" data-stage="1" aria-expanded="false">
-            <div class="stage-tab-top">
-              <span class="stage-num">Stage 1</span>
-              <span class="stage-top-right">
-                <span class="stage-tag">Total Station &amp; Theodolite</span>
-                <span class="stage-toggle-icon" aria-hidden="true"></span>
-              </span>
-            </div>
-            <div class="stage-name">Traverse Control</div>
-            <p class="stage-desc">
-              Executed closed-loop traverse observations across primary control stations using a Total Station and Theodolite, performing systematic backsight and foresight checks.
-            </p>
-            <div class="stage-bullets-collapse">
-              <div class="stage-bullets-inner">
-                <ul class="stage-bullets">
-                  <li>Closed-loop traverse tying primary control stations across the Purwanchal Campus boundary.</li>
-                  <li>Systematic backsight and foresight checks with Total Station and Theodolite setups.</li>
-                  <li>Face-left and face-right angular checks to eliminate collimation and observational error.</li>
-                </ul>
-              </div>
-            </div>
-          </button>
-
-          <button type="button" class="stage-tab" data-stage="2" aria-expanded="false">
-            <div class="stage-tab-top">
-              <span class="stage-num">Stage 2</span>
-              <span class="stage-top-right">
-                <span class="stage-tag">Detail Pickup</span>
-                <span class="stage-toggle-icon" aria-hidden="true"></span>
-              </span>
-            </div>
-            <div class="stage-name">Topographic Data Collection</div>
-            <p class="stage-desc">
-              Recorded horizontal and vertical zenith angles, slope distances, and terrain details covering campus roads, retaining walls, ridges, and department buildings.
-            </p>
-            <div class="stage-bullets-collapse">
-              <div class="stage-bullets-inner">
-                <ul class="stage-bullets">
-                  <li>Picked up department buildings, road networks, retaining walls, and drainage features.</li>
-                  <li>Captured natural terrain breaklines, ridges, and spot elevations for contouring.</li>
-                  <li>Maintained structured field book logs cross-referenced with station benchmarks.</li>
-                </ul>
-              </div>
-            </div>
-          </button>
-
-          <button type="button" class="stage-tab" data-stage="3" aria-expanded="false">
-            <div class="stage-tab-top">
-              <span class="stage-num">Stage 3</span>
-              <span class="stage-top-right">
-                <span class="stage-tag">MS Excel Computation</span>
-                <span class="stage-toggle-icon" aria-hidden="true"></span>
-              </span>
-            </div>
-            <div class="stage-name">Survey Reduction &amp; Adjustment</div>
-            <p class="stage-desc">
-              Computed reduced levels (RL), northing/easting coordinates, and angular/linear closure adjustments using MS Excel.
-            </p>
-            <div class="stage-bullets-collapse">
-              <div class="stage-bullets-inner">
-                <ul class="stage-bullets">
-                  <li>Balanced angular misclosure and adjusted linear closure via Bowditch’s rule.</li>
-                  <li>Converted raw slope distances and zenith angles into 3D coordinates and elevations.</li>
-                  <li>Prepared validated coordinate reduction sheets ready for AutoCAD base plotting.</li>
-                </ul>
-              </div>
-            </div>
-          </button>
-
-          <button type="button" class="stage-tab" data-stage="4" aria-expanded="false">
-            <div class="stage-tab-top">
-              <span class="stage-num">Stage 4</span>
-              <span class="stage-top-right">
-                <span class="stage-tag">AutoCAD 2D</span>
-                <span class="stage-toggle-icon" aria-hidden="true"></span>
-              </span>
-            </div>
-            <div class="stage-name">CAD Drafting</div>
-            <p class="stage-desc">
-              Produced a scaled 1:500 topographic base map in AutoCAD featuring organized layers for control benchmarks, structures, road networks, contours/terrain features, and coordinate tables.
-            </p>
-            <div class="stage-bullets-collapse">
-              <div class="stage-bullets-inner">
-                <ul class="stage-bullets">
-                  <li>Organized CAD layers for control benchmarks, buildings, road networks, and contours.</li>
-                  <li>Integrated coordinate table, North orientation arrow, and engineering legend.</li>
-                  <li>Exported final 1:500 scale topographic deliverable sheet for review.</li>
-                </ul>
-              </div>
-            </div>
-          </button>
-        </div>
-
-        <!-- Right 7 Cols: 1:500 AutoCAD Topographic Sheet Specimen -->
-        <div class="col-span-7 cad-viewport-container">
-          <div class="cad-toolbar">
-            <div class="mono sheet-label">1:500 AutoCAD Topographic Sheet · IOE Purwanchal Campus</div>
-            <button type="button" class="btn btn-outline btn-sm cad-inspect-btn" id="openSheetModalBtn">
-              <span class="mono">Inspect Full Sheet &nearr;</span>
-            </button>
+        <!-- Left: headline + intro -->
+        <div class="column" style="max-width:none;">
+          <div class="hero-label animate-fade-in">
+            Civil Engineering Undergraduate · Tribhuvan University
           </div>
 
-          <div class="cad-sheet-wrap" id="cadSheetView">
-            <button type="button" class="sheet-preview-trigger" id="openSheetImageBtn" aria-label="Open full-size 1:500 topographic survey map">
+          <h1 class="hero-title animate-fade-in delay-1" id="heroTitle">
+            Precision <span class="accent">field</span> surveying<br>
+            and <span class="accent">civil engineering</span> design.
+          </h1>
+
+          <p class="hero-sub animate-fade-in delay-2">
+            Civil engineering undergraduate at <strong>IOE, Purwanchal Campus</strong>
+            combining hands-on <strong>Total Station &amp; Theodolite</strong> traverse control
+            from a 10-day survey camp with <strong>1:500 AutoCAD</strong> topographic drafting,
+            <strong>MS Excel</strong> quantity estimation, and foundational
+            <strong>Python &amp; C</strong> programming.
+          </p>
+
+          <!-- Hero meta: location + availability -->
+          <div class="hero-meta animate-fade-in delay-3">
+            <span class="meta-item"><span class="accent">Itahari</span> Nepal</span>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <span class="meta-item"><span class="accent">Available</span> for internships &amp; survey assignments</span>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <span class="meta-item"><span class="accent">B.E.</span> Civil Engineering · IOE Purwanchal</span>
+          </div>
+
+          <!-- CTAs — minimal, just the three essentials -->
+          <div class="hero-actions animate-fade-in delay-4">
+            <a href="./fieldwork.html" class="btn btn-primary">
+              Explore Fieldwork
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="./cv.html" class="btn btn-ghost">
+              View CV
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://github.com/Bishal-Phuyal" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: portrait — no background behind transparent PNG -->
+        <div class="animate-fade-in delay-2" style="display:flex;justify-content:center;">
+          <div class="hero-portrait">
+            <div class="hero-portrait-frame">
               <img
-                src="./assets/images/survey-camp-topographic-map.png"
-                alt="Actual 1:500 topographic base map drafted in AutoCAD for the 2025 IOE Purwanchal Campus Dharan Survey Camp"
-                width="2696"
-                height="2072"
-                loading="lazy"
+                src="./src/assets/images/bishal_profile_cutout.png"
+                alt="Portrait of Bishal Phuyal, Civil Engineering undergraduate"
+                width="896"
+                height="1200"
                 referrerpolicy="no-referrer"
+                loading="eager"
               >
+            </div>
+            <div class="hero-portrait-caption">Bishal Phuyal · Itahari, Nepal</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div style="height:1px;background:var(--rule);margin:var(--s12) calc(-1 * var(--gutter));border:none;"></div>
+
+    <!-- FEATURED PROJECT — editorial layout, topo map gets space -->
+    <section class="section" aria-labelledby="workTitle">
+      <div class="grid" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s8);align-items:start;">
+
+        <!-- Left: project lead + metadata + summary + CTA -->
+        <div>
+          <div class="hero-label animate-fade-in" style="margin-bottom:var(--s4);">
+            Selected Work · 01
+          </div>
+
+          <h2 class="project-lead animate-fade-in delay-1">
+            10-Day Engineering Survey Camp
+            <span class="accent">Topographic Mapping</span>
+          </h2>
+
+          <p class="project-summary animate-fade-in delay-2">
+            Closed-loop traverse control with Total Station and Theodolite, MS Excel coordinate
+            and reduced level (RL) reduction, and a 1:500 AutoCAD 2D topographic base map —
+            completed at IOE Purwanchal Campus, Dharan in 2025.
+          </p>
+
+          <div class="project-meta-list animate-fade-in delay-3">
+            <div class="meta-row"><span class="val">Location</span> IOE Purwanchal Campus, Dharan</div>
+            <div class="meta-row"><span class="val">Year</span> <span class="accent">2025</span> · 2082 BS</div>
+            <div class="meta-row"><span class="val">Scale</span> <span class="accent">1:500</span></div>
+            <div class="meta-row"><span class="val">Instruments</span> Total Station · Theodolite</div>
+            <div class="meta-row"><span class="val">Software</span> MS Excel · AutoCAD 2D</div>
+          </div>
+
+          <div class="project-image-actions animate-fade-in delay-4" style="margin-top:var(--s4);">
+            <a href="./fieldwork.html" class="btn btn-primary btn-sm">
+              Read the case study
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="./cv.html" class="btn btn-ghost btn-sm">
+              View CV
+            </a>
+            <a href="https://github.com/Bishal-Phuyal" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: topographic map — large editorial image -->
+        <div class="project-image-wrap animate-fade-in delay-2">
+          <img
+            src="./assets/images/survey-camp-topographic-map.png"
+            alt="1:500 AutoCAD topographic base map of IOE Purwanchal Campus — 2025 survey camp"
+            width="2696"
+            height="2072"
+            loading="eager"
+            referrerpolicy="no-referrer"
+          >
+          <div class="project-image-caption">
+            Fig. 01 — 1:500 AutoCAD Topographic Base Map · IOE Purwanchal Campus · 2025
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div style="height:1px;background:var(--rule);margin:var(--s12) calc(-1 * var(--gutter));border:none;"></div>
+
+    <!-- TECHNICAL SKILLS — compact typographic index -->
+    <section class="section" aria-labelledby="skillsTitle">
+      <div class="section-head">
+        <span class="section-index">02</span>
+        <h2 class="section-title" id="skillsTitle">Technical <span style="color:var(--accent);font-style:italic;">Capabilities</span></h2>
+        <span class="section-meta">Click any entry to expand</span>
+      </div>
+
+      <div class="skills-index">
+
+        <!-- Drafting -->
+        <div class="skill-category">
+          <div class="skill-category-head">
+            <span class="skill-category-name">Drafting</span>
+            <span class="skill-category-count">1 tool</span>
+          </div>
+          <div class="skill-list">
+            <button type="button" class="skill-row" data-skill="autoCAD" aria-expanded="false">
+              <span class="skill-name">AutoCAD 2D</span>
+              <span class="skill-toggle" aria-hidden="true"></span>
+              <div class="skill-detail">
+                <div class="skill-detail-inner">
+                  <p>2D drafting, residential and building plans, topographic survey plotting, and organized layer management. Produced the scaled 1:500 topographic base map for Purwanchal Campus.</p>
+                  <div class="specs">Layer Management · Topographic Plotting · Residential &amp; Building Plans</div>
+                </div>
+              </div>
             </button>
           </div>
+        </div>
 
-          <div class="cad-statusbar">
-            <div class="coord-readout">
-              1:500 Topographic Base Map · Click drawing or <span>Inspect Full Sheet</span> to zoom
-            </div>
-            <div class="cad-status-links">
-              <a href="./public/assets/aistudio/survey_8ebee179.pdf" target="_blank" rel="noopener noreferrer" class="cad-pdf-link">View AutoCAD Topo Sheet (PDF) &nearr;</a>
-            </div>
+        <!-- Estimation -->
+        <div class="skill-category">
+          <div class="skill-category-head">
+            <span class="skill-category-name">Estimation</span>
+            <span class="skill-category-count">1 tool</span>
+          </div>
+          <div class="skill-list">
+            <button type="button" class="skill-row" data-skill="excel" aria-expanded="false">
+              <span class="skill-name">MS Excel</span>
+              <span class="skill-toggle" aria-hidden="true"></span>
+              <div class="skill-detail">
+                <div class="skill-detail-inner">
+                  <p>Quantity estimation, Bill of Quantities (BOQ) preparation, and traverse computation and adjustment. Reduced raw survey angles and distances into RL and Northing/Easting coordinates using Bowditch's rule.</p>
+                  <div class="specs">Quantity Estimation · BOQ · Traverse Adjustment · RL &amp; Coordinates</div>
+                </div>
+              </div>
+            </button>
           </div>
         </div>
+
+        <!-- Surveying -->
+        <div class="skill-category">
+          <div class="skill-category-head">
+            <span class="skill-category-name">Surveying</span>
+            <span class="skill-category-count">2 instruments</span>
+          </div>
+          <div class="skill-list">
+            <button type="button" class="skill-row" data-skill="ts" aria-expanded="false">
+              <span class="skill-name">Total Station (TS)</span>
+              <span class="skill-toggle" aria-hidden="true"></span>
+              <div class="skill-detail">
+                <div class="skill-detail-inner">
+                  <p>Electronic distance measurement, coordinate geometry, and topographic detail pickup. Operated across closed-loop control stations during the 10-day survey camp to establish traverse control and record road, retaining wall, and building details.</p>
+                  <div class="specs">EDM Observation · Traverse Control · Detail Pickup · Coordinate Geometry</div>
+                </div>
+              </div>
+            </button>
+
+            <button type="button" class="skill-row" data-skill="theo" aria-expanded="false">
+              <span class="skill-name">Optical Theodolite</span>
+              <span class="skill-toggle" aria-hidden="true"></span>
+              <div class="skill-detail">
+                <div class="skill-detail-inner">
+                  <p>Horizontal and vertical zenith angle measurement. Face-left and face-right observations to minimize collimation error and verify angular closure across traverse stations.</p>
+                  <div class="specs">Horizontal &amp; Vertical Angles · Face L/R Checks · Angular Closure</div>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Programming -->
+        <div class="skill-category">
+          <div class="skill-category-head">
+            <span class="skill-category-name">Programming</span>
+            <span class="skill-category-count">2 languages</span>
+          </div>
+          <div class="skill-list">
+            <button type="button" class="skill-row" data-skill="python" aria-expanded="false">
+              <span class="skill-name">Python</span>
+              <span class="skill-toggle" aria-hidden="true"></span>
+              <div class="skill-detail">
+                <div class="skill-detail-inner">
+                  <p>Applied basic Python scripting and numerical calculation logic for repetitive academic formulas and structured computation tasks.</p>
+                  <div class="specs">Numerical Logic · Basic Scripting</div>
+                </div>
+              </div>
+            </button>
+
+            <button type="button" class="skill-row" data-skill="c" aria-expanded="false">
+              <span class="skill-name">C (Basics)</span>
+              <span class="skill-toggle" aria-hidden="true"></span>
+              <div class="skill-detail">
+                <div class="skill-detail-inner">
+                  <p>Core grounding in C control flow, functions, arrays, and structured algorithmic problem solving from the IOE civil engineering curriculum.</p>
+                  <div class="specs">Control Flow · Functions · Arrays · Foundational C</div>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+
       </div>
     </section>
 
-    <!-- TECHNICAL SKILLS & ENGINEERING TOOLKIT -->
-    <section id="skills" aria-labelledby="skillsTitle">
-      <div class="section-header">
-        <div class="sec-index">Toolkit</div>
-        <div class="sec-title-wrap">
-          <h2 class="sec-title" id="skillsTitle">Technical <span class="editorial-emphasis">Disciplines</span> &amp; Instruments</h2>
-        </div>
-        <div class="sec-meta mono">
-          Select Any Entry to Expand<br>
-          Core Competencies
-        </div>
+    <!-- DIVIDER -->
+    <div style="height:1px;background:var(--rule);margin:var(--s12) calc(-1 * var(--gutter));border:none;"></div>
+
+    <!-- EDUCATION — chronological -->
+    <section class="section" aria-labelledby="eduTitle">
+      <div class="section-head">
+        <span class="section-index">03</span>
+        <h2 class="section-title" id="eduTitle">Academic <span style="color:var(--accent);font-style:italic;">Formation</span></h2>
+        <span class="section-meta">2021 – Present</span>
       </div>
 
-      <div class="skills-matrix" id="skillsGrid">
-        <button type="button" class="skill-card" aria-expanded="false">
-          <div class="skill-card-head">
-            <div class="skill-top">
-              <span class="skill-cat mono">Drafting</span>
-              <span class="skill-toggle-icon" aria-hidden="true"></span>
-            </div>
-            <h3 class="skill-title">AutoCAD 2D</h3>
-            <p class="skill-desc">
-              2D drafting, residential/building plans, topographic survey plotting, and organized layer management.
-            </p>
-          </div>
-          <div class="skill-detail-collapse">
-            <div class="skill-detail-inner">
-              <div class="skill-detail">
-                <p>Produced the scaled 1:500 topographic base map for Purwanchal Campus featuring dedicated layers for benchmarks, department structures, road networks, terrain contours, and coordinate tables.</p>
-                <div class="skill-specs mono">Layer Management · Topo Plotting · Residential Plans</div>
-              </div>
-            </div>
-          </div>
-        </button>
+      <div class="education-timeline">
 
-        <button type="button" class="skill-card" aria-expanded="false">
-          <div class="skill-card-head">
-            <div class="skill-top">
-              <span class="skill-cat mono">Estimation</span>
-              <span class="skill-toggle-icon" aria-hidden="true"></span>
-            </div>
-            <h3 class="skill-title">MS Excel</h3>
-            <p class="skill-desc">
-              Quantity estimation, Bill of Quantities (BOQ) preparation, and traverse computation and adjustment.
+        <div class="education-entry animate-fade-in delay-3">
+          <div class="education-year">
+            2023 – Present
+            <span class="sub">Undergraduate · B.C.E.</span>
+          </div>
+          <div class="education-content">
+            <div class="education-institution">Bachelor of Civil Engineering (B.C.E.)</div>
+            <div class="education-degree">Institute of Engineering (IOE), Purwanchal Campus — Tribhuvan University · Dharan, Nepal</div>
+            <p class="education-desc">
+              Undergraduate civil engineering coursework covering Engineering Surveying, AutoCAD 2D Civil Drafting,
+              Quantity Estimation, and Engineering Computation. The academic work directly supports the practical
+              fieldwork documented on the Fieldwork page.
             </p>
           </div>
-          <div class="skill-detail-collapse">
-            <div class="skill-detail-inner">
-              <div class="skill-detail">
-                <p>Reduced raw survey angles and distances into Reduced Levels (RL) and Northing/Easting coordinates while applying Bowditch’s angular and linear misclosure adjustments alongside engineering takeoffs.</p>
-                <div class="skill-specs mono">Quantity Estimation · BOQ · Traverse Adjustment</div>
-              </div>
-            </div>
-          </div>
-        </button>
+        </div>
 
-        <button type="button" class="skill-card" aria-expanded="false">
-          <div class="skill-card-head">
-            <div class="skill-top">
-              <span class="skill-cat mono">Surveying</span>
-              <span class="skill-toggle-icon" aria-hidden="true"></span>
-            </div>
-            <h3 class="skill-title">Total Station (TS)</h3>
-            <p class="skill-desc">
-              Electronic distance measurement, coordinate geometry, and topographic detail pickup across terrain.
-            </p>
-          </div>
-          <div class="skill-detail-collapse">
-            <div class="skill-detail-inner">
-              <div class="skill-detail">
-                <p>Operated across closed-loop control stations during the 10-day survey camp to establish traverse control, perform backsight/foresight checks, and record road, retaining wall, and building details.</p>
-                <div class="skill-specs mono">EDM Observation · Traverse Control · Detail Pickup</div>
-              </div>
-            </div>
-          </div>
-        </button>
+        <div class="education-training animate-fade-in delay-4">
+          <div class="training-title">10-Day Engineering Survey Camp</div>
+          <div class="training-sub">Field Training · IOE Purwanchal Campus · 2025 · 2082 BS</div>
+          <p>
+            Closed-loop traverse observation with Total Station and Theodolite, MS Excel coordinate and RL
+            computation, and 1:500 AutoCAD topographic base mapping. The full four-stage workflow is
+            documented on the <a href="./fieldwork.html">Fieldwork page</a>.
+          </p>
+        </div>
 
-        <button type="button" class="skill-card" aria-expanded="false">
-          <div class="skill-card-head">
-            <div class="skill-top">
-              <span class="skill-cat mono">Surveying</span>
-              <span class="skill-toggle-icon" aria-hidden="true"></span>
-            </div>
-            <h3 class="skill-title">Optical Theodolite</h3>
-            <p class="skill-desc">
-              Horizontal and vertical zenith angle measurement and systematic field traverse checks.
+        <div class="education-entry animate-fade-in delay-5">
+          <div class="education-year">
+            2023
+            <span class="sub">2080 BS · Grade 12</span>
+          </div>
+          <div class="education-content">
+            <div class="education-institution">School Leaving Certificate (S.L.C.) — Grade 12, Science</div>
+            <div class="education-degree">Shree Sainik Awasiya Mahavidyalaya · Dharan, Sunsari, Nepal</div>
+            <p class="education-desc">
+              Completed the Grade 12 science stream qualification at Shree Sainik Awasiya Mahavidyalaya,
+              Dharan. This formed the academic foundation before enrolling in the B.C.E. programme at IOE.
             </p>
           </div>
-          <div class="skill-detail-collapse">
-            <div class="skill-detail-inner">
-              <div class="skill-detail">
-                <p>Conducted face-left and face-right horizontal and vertical angle observations to minimize collimation error and verify angular closure across traverse stations.</p>
-                <div class="skill-specs mono">Horizontal &amp; Vertical Angles · Face L/R Checks</div>
-              </div>
-            </div>
-          </div>
-        </button>
+        </div>
 
-        <button type="button" class="skill-card" aria-expanded="false">
-          <div class="skill-card-head">
-            <div class="skill-top">
-              <span class="skill-cat mono">Programming</span>
-              <span class="skill-toggle-icon" aria-hidden="true"></span>
-            </div>
-            <h3 class="skill-title">Python</h3>
-            <p class="skill-desc">
-              Numerical logic and basic scripting supporting engineering calculations.
+        <div class="education-entry animate-fade-in delay-6">
+          <div class="education-year">
+            2021
+            <span class="sub">2078 BS · Grade 10</span>
+          </div>
+          <div class="education-content">
+            <div class="education-institution">Secondary Education Examination (S.E.E.) — Grade 10</div>
+            <div class="education-degree">Shree Sainik Awasiya Mahavidyalaya · Dharan, Sunsari, Nepal</div>
+            <p class="education-desc">
+              Completed the Grade 10 national examination at Shree Sainik Awasiya Mahavidyalaya, Dharan.
+              This preceded the S.L.C. (Grade 12) and formed part of the earlier academic pathway.
             </p>
           </div>
-          <div class="skill-detail-collapse">
-            <div class="skill-detail-inner">
-              <div class="skill-detail">
-                <p>Applied basic Python scripting and numerical calculation logic for repetitive academic formulas and structured computation tasks.</p>
-                <div class="skill-specs mono">Numerical Logic · Basic Scripting</div>
-              </div>
-            </div>
-          </div>
-        </button>
+        </div>
 
-        <button type="button" class="skill-card" aria-expanded="false">
-          <div class="skill-card-head">
-            <div class="skill-top">
-              <span class="skill-cat mono">Programming</span>
-              <span class="skill-toggle-icon" aria-hidden="true"></span>
-            </div>
-            <h3 class="skill-title">C (Basics)</h3>
-            <p class="skill-desc">
-              Foundational procedural programming, control structures, and problem solving.
-            </p>
-          </div>
-          <div class="skill-detail-collapse">
-            <div class="skill-detail-inner">
-              <div class="skill-detail">
-                <p>Core grounding in C control flow, functions, arrays, and structured algorithmic problem solving from the IOE civil engineering curriculum.</p>
-                <div class="skill-specs mono">Control Flow · Functions · Foundational C</div>
-              </div>
-            </div>
-          </div>
-        </button>
       </div>
+
+      <p style="margin-top:var(--s8);font-family:var(--font-mono);font-size:var(--t-xs);letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);">
+        Complete education history also available on the
+        <a href="./education.html" style="color:var(--accent);text-decoration:underline;text-underline-offset:2px;">Education page</a>
+        and the
+        <a href="./cv.html" style="color:var(--accent);text-decoration:underline;text-underline-offset:2px;">CV</a>.
+      </p>
     </section>
 
-    <!-- EDUCATION & FIELD TRAINING LEDGER -->
-    <section id="education" aria-labelledby="educationTitle">
-      <div class="section-header">
-        <div class="sec-index">Credentials</div>
-        <div class="sec-title-wrap">
-          <h2 class="sec-title" id="educationTitle">Academic <span class="editorial-emphasis">Formation</span> &amp; Field Training</h2>
-        </div>
-        <div class="sec-meta mono">
-          University &amp; Field Training<br>
-          2023 – Present
-        </div>
-      </div>
+    <!-- DIVIDER -->
+    <div style="height:1px;background:var(--rule);margin:var(--s12) calc(-1 * var(--gutter));border:none;"></div>
 
-      <div>
-        <div class="ledger-row">
-          <div class="ledger-date">
-            <span>2023 – Present</span>
+    <!-- CONTACT — understated closing -->
+    <section class="contact-section" aria-labelledby="contactTitle">
+      <div class="grid" style="grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:var(--s12);align-items:start;">
+
+        <!-- Left: contact info -->
+        <div>
+          <div class="section-head" style="border-bottom:none;padding-bottom:0;margin-bottom:var(--s6);">
+            <span class="section-index">04</span>
+            <h2 class="section-title" id="contactTitle">Get in <span style="color:var(--accent);font-style:italic;">touch</span></h2>
           </div>
-          <div class="ledger-body">
-            <h3 class="ledger-inst">Tribhuvan University — Institute of Engineering (IOE)</h3>
-            <div class="ledger-degree">Bachelor of Civil Engineering (BCE) · Purwanchal Campus</div>
-            <p class="ledger-notes">
-              Undergraduate coursework covering Engineering Surveying, AutoCAD 2D Civil Drafting, Quantity Estimation, and Engineering Computation.
-            </p>
+
+          <p style="font-size:var(--t-hero-sub);line-height:1.55;color:var(--ink-soft);max-width:36ch;margin-bottom:var(--s6);">
+            Interested in discussing an internship, survey assignment, or civil project?
+            Reach out by email or use the form. I read every message and reply when I can.
+          </p>
+
+          <div class="contact-methods">
+            <a href="mailto:bishal1phuyal@gmail.com" class="contact-method">
+              <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              bishal1phuyal@gmail.com
+            </a>
+            <a href="https://github.com/Bishal-Phuyal" target="_blank" rel="noopener noreferrer" class="contact-method">
+              <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.356 9.127 7.94 10.055a1 1 0 0 0 .656.015 1 1 0 0 0 .655-.015 10.534 10.534 0 0 0 5.225-2.777 1 1 0 0 0-.054-.647 10.58 10.58 0 0 0-5.056-4.14A1 1 0 0 0 12 20c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+              GitHub
+            </a>
+            <a href="./cv.html" class="contact-method">
+              <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+              Full CV
+            </a>
+            <span class="contact-method" style="cursor:default;">
+              <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              Itahari, Nepal · IOE Dharan
+            </a>
           </div>
-          <div class="ledger-loc">
-            <span>Dharan, Nepal</span>
-            <span class="accent-note">Undergraduate</span>
-          </div>
+
+          <p style="font-size:var(--t-small);color:var(--ink-muted);margin-top:var(--s6);">
+            Available for internships and engineering collaboration. Based in Itahari, Nepal.
+          </p>
         </div>
 
-        <div class="ledger-row">
-          <div class="ledger-date">
-            <span>2025</span>
-            <span class="bs">Intensive</span>
-          </div>
-          <div class="ledger-body">
-            <h3 class="ledger-inst">10-Day Engineering Survey Camp</h3>
-            <div class="ledger-degree">Topographic Mapping &amp; Closed Traverse Control · IOE, Purwanchal Campus</div>
-            <p class="ledger-notes">
-              Closed-loop traverse observation with Total Station and Theodolite, MS Excel coordinate/RL reduction, and 1:500 AutoCAD topographic base mapping.
-            </p>
-          </div>
-          <div class="ledger-loc">
-            <span>Purwanchal Campus, Dharan</span>
-            <span class="accent-note">Scale 1:500</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT & DISPATCH -->
-    <section id="contact" aria-labelledby="contactTitle">
-      <div class="section-header">
-        <div class="sec-index">Contact</div>
-        <div class="sec-title-wrap">
-          <h2 class="sec-title" id="contactTitle">Start a <span class="editorial-emphasis">Conversation</span></h2>
-        </div>
-        <div class="sec-meta mono">
-          Direct Inquiry<br>
-          Itahari, Nepal
-        </div>
-      </div>
-
-      <div class="contact-showcase">
-        <div class="contact-info-col">
-          <div>
-            <div class="contact-eyebrow">
-              <span class="contact-eyebrow-line" aria-hidden="true"></span>
-              <span class="mono">Available for Internships &amp; Engineering Collaboration</span>
+        <!-- Right: contact form -->
+        <div>
+          <div class="contact-card animate-fade-in delay-4" style="padding:var(--s6);">
+            <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:var(--s4);padding-bottom:var(--s3);border-bottom:1px solid var(--rule);">
+              <h3 style="font-family:var(--font-display);font-size:var(--t-h3);letter-spacing:-0.01em;">Send a Message</h3>
+              <span class="label" style="color:var(--ink-muted);font-size:0.68rem;">I read every message</span>
             </div>
 
-            <h3 class="contact-lead">
-              Interested in discussing an internship, survey assignment, or civil project?
-            </h3>
-
-            <p class="contact-copy-text">
-              Send a message using the form or email me directly. Click the address below to contact me.
-            </p>
-
-            <div class="contact-detail-list">
-              <a href="mailto:bishal1phuyal@gmail.com" class="contact-detail-row" title="Click to email bishal1phuyal@gmail.com">
-                <span class="contact-icon-tile" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                </span>
-                <span class="contact-detail-text">
-                  <span class="contact-detail-label">Email</span>
-                  <span class="contact-detail-value">bishal1phuyal@gmail.com</span>
-                </span>
-              </a>
-
-              <div class="contact-detail-row contact-detail-static">
-                <span class="contact-icon-tile" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
-                </span>
-                <span class="contact-detail-text">
-                  <span class="contact-detail-label">Location</span>
-                  <span class="contact-detail-value">Itahari, Nepal · IOE Dharan</span>
-                </span>
+            <form id="contactForm" data-email="bishal1phuyal@gmail.com" data-web3forms-access-key="YOUR_WEB3FORMS_ACCESS_KEY" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="senderName">Your Name <span class="req">Required</span></label>
+                  <input class="form-input" type="text" id="senderName" name="name" autocomplete="name" placeholder="Your full name" minlength="2" maxlength="100" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="senderEmail">Email Address <span class="req">Required</span></label>
+                  <input class="form-input" type="email" id="senderEmail" name="email" autocomplete="email" placeholder="name@org.com" maxlength="160" required>
+                </div>
               </div>
-            </div>
-          </div>
-
-          <div class="contact-connect-block">
-            <span class="contact-connect-label">Quick Links</span>
-            <div class="contact-footer-links">
-              <a href="mailto:bishal1phuyal@gmail.com" class="contact-tile-link">Mail &nearr;</a>
-              <a href="https://github.com/Bishal-Phuyal" target="_blank" rel="noopener noreferrer" class="contact-tile-link">GitHub &nearr;</a>
-              <button type="button" class="contact-tile-link" id="contactCvTrigger">View CV Modal &nearr;</button>
-              <a href="./cv.html" class="contact-tile-link">Full CV Page &nearr;</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="contact-card">
-          <h3 class="contact-card-title">Send a Message</h3>
-          <form
-            id="contactForm"
-            data-email="bishal1phuyal@gmail.com"
-            data-web3forms-access-key="YOUR_WEB3FORMS_ACCESS_KEY"
-            novalidate
-          >
-            <div class="form-row-two">
               <div class="form-group">
-                <label class="form-label" for="senderName">
-                  <span>Your Name</span>
-                  <span>Required</span>
-                </label>
-                <input class="form-input" type="text" id="senderName" name="name" autocomplete="name" placeholder="Your full name" minlength="2" maxlength="100" required>
+                <label class="form-label" for="senderSubject">Subject / Project Type <span style="color:var(--ink-muted);">Optional</span></label>
+                <input class="form-input" type="text" id="senderSubject" name="subject" placeholder="e.g., Internship Inquiry, Surveying Work" maxlength="140">
               </div>
-
               <div class="form-group">
-                <label class="form-label" for="senderEmail">
-                  <span>Email Address</span>
-                  <span>Required</span>
-                </label>
-                <input class="form-input" type="email" id="senderEmail" name="email" autocomplete="email" placeholder="name@org.com" maxlength="160" required>
+                <label class="form-label" for="senderMsg">Message <span id="charCount" style="color:var(--ink-muted);">0 / 1000</span></label>
+                <textarea class="form-textarea" id="senderMsg" name="message" minlength="5" maxlength="1000" placeholder="Write your message..." required></textarea>
               </div>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="senderSubject">
-                <span>Subject / Project Type</span>
-                <span>Optional</span>
-              </label>
-              <input class="form-input" type="text" id="senderSubject" name="subject" placeholder="e.g., Internship Inquiry, Surveying Work, Academic" maxlength="140">
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="senderMsg">
-                <span>Message</span>
-                <span id="charCount">0 / 1000</span>
-              </label>
-              <textarea class="form-textarea" id="senderMsg" name="message" minlength="5" maxlength="1000" placeholder="Write your message..." required></textarea>
-            </div>
-
-            <div class="form-submit-row">
-              <button type="submit" id="contactSubmit" class="btn btn-primary btn-full">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
-                <span>Send Message</span>
-              </button>
-              <div id="formStatus" class="form-status" role="status" aria-live="polite" aria-atomic="true"></div>
-            </div>
-          </form>
+              <div class="form-submit">
+                <button type="submit" id="contactSubmit" class="btn btn-primary btn-sm">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                  Send Message
+                </button>
+                <div id="formStatus" class="form-status" role="status" aria-live="polite" aria-atomic="true"></div>
+              </div>
+            </form>
+          </div>
         </div>
+
       </div>
     </section>
 
     <!-- FOOTER -->
     <footer class="site-footer">
-      <div class="footer-bar">
-        <div class="mono">&copy; 2025 Bishal Phuyal · Itahari, Nepal · Civil Engineering &amp; Surveying</div>
-        <div class="footer-actions mono">
-          <a href="https://github.com/Bishal-Phuyal" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="./cv.html">CV Page</a>
-          <a href="./assets/docs/Bishal_Phuyal_CV.pdf" download="Bishal_Phuyal_CV.pdf">Download PDF</a>
-          <a href="#top" class="footer-top-link">Back to Top &uarr;</a>
+      <div class="wrap">
+        <div class="footer-bar">
+          <span>&copy; 2025 Bishal Phuyal · Itahari, Nepal · Civil Engineering &amp; Surveying</span>
+          <div class="footer-links">
+            <a href="./">Home</a>
+            <a href="./fieldwork.html">Fieldwork</a>
+            <a href="./skills.html">Skills</a>
+            <a href="./education.html">Education</a>
+            <a href="./contact.html">Contact</a>
+            <a href="./cv.html">Full CV</a>
+            <a href="https://github.com/Bishal-Phuyal" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="./assets/docs/Bishal_Phuyal_CV.pdf" download="Bishal_Phuyal_CV.pdf">Download PDF</a>
+          </div>
         </div>
       </div>
     </footer>
+
   </main>
 
-  <!-- MODAL 1: CLEAN ATS-READY CV MODAL (NO GITHUB, ITAHARI NEPAL, CONCISE SURVEY SUMMARY) -->
-  <div class="modal-backdrop" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle" hidden>
-    <div class="modal-window">
-      <div class="modal-header">
-        <div class="mono modal-title" id="cvModalTitle">Curriculum Vitae · Bishal Phuyal</div>
-        <div class="modal-header-actions">
-          <a class="btn btn-outline btn-sm" href="./assets/docs/Bishal_Phuyal_CV.pdf" download="Bishal_Phuyal_CV.pdf">
-            <span class="mono">Download PDF &darr;</span>
-          </a>
-          <button type="button" class="btn btn-primary btn-sm" id="printCvModalBtn">
-            <span class="mono">Print A4 &darr;</span>
-          </button>
-          <button type="button" class="btn btn-outline btn-sm" id="closeCvBtn">
-            <span class="mono">Close &times;</span>
-          </button>
-        </div>
-      </div>
-
-      <div class="cv-paper">
-        <div class="cv-head">
-          <div>
-            <div class="cv-name">BISHAL PHUYAL</div>
-            <div class="cv-contact-summary">Itahari, Nepal | Email: <a href="mailto:bishal1phuyal@gmail.com">bishal1phuyal@gmail.com</a></div>
-          </div>
-        </div>
-
-        <div class="cv-sec">
-          <div class="cv-sec-title">Objective</div>
-          <p class="cv-prose">
-            Civil Engineering undergraduate at IOE, Purwanchal Campus seeking a Civil Engineering or Field Surveying Internship. Bringing hands-on experience in closed-traverse topographic mapping, Total Station operation, AutoCAD 2D drafting, and Excel-based quantity estimation.
-          </p>
-        </div>
-
-        <div class="cv-sec">
-          <div class="cv-sec-title">Education</div>
-          <div class="cv-item">
-            <div class="cv-item-head">
-              <span>Bachelor of Civil Engineering (BCE)</span>
-              <span class="mono">2023 – Present (2080 BS – Present)</span>
-            </div>
-            <div class="cv-item-sub">Institute of Engineering (IOE), Purwanchal Campus — Tribhuvan University | Dharan, Nepal</div>
-          </div>
-          <div class="cv-item">
-            <div class="cv-item-head">
-              <span>School Leaving Certificate (SLC) — Grade 12, Science</span>
-              <span class="mono">2023 (2080 BS)</span>
-            </div>
-            <div class="cv-item-sub">Shree Sainik Awasiya Mahavidyalaya | Dharan, Sunsari, Nepal</div>
-          </div>
-          <div class="cv-item">
-            <div class="cv-item-head">
-              <span>Secondary Education Examination (SEE) — Grade 10</span>
-              <span class="mono">2021 (2078 BS)</span>
-            </div>
-            <div class="cv-item-sub">Shree Sainik Awasiya Mahavidyalaya | Dharan, Sunsari, Nepal</div>
-          </div>
-        </div>
-
-        <div class="cv-sec">
-          <div class="cv-sec-title">Field Training &amp; Practical Experience</div>
-          <div class="cv-item">
-            <div class="cv-item-head">
-              <span>10-Day Engineering Survey Camp — Topographic Mapping &amp; Closed Traverse Control</span>
-              <span class="mono">2025 (2082 BS)</span>
-            </div>
-            <div class="cv-item-sub">IOE, Purwanchal Campus, Dharan | Map Scale: 1:500</div>
-            <p class="cv-prose">
-              Completed closed-traverse field surveying with Total Station and Theodolite, MS Excel coordinate and reduced level (RL) computation, and 1:500 AutoCAD topographic base mapping.
-            </p>
-          </div>
-        </div>
-
-        <div class="cv-sec" style="margin-bottom: 0;">
-          <div class="cv-sec-title">Technical Skills</div>
-          <ul class="cv-bullets">
-            <li><strong>Drafting &amp; Design:</strong> AutoCAD (2D drafting, residential/building plans, topographic survey plotting, layer management)</li>
-            <li><strong>Surveying Instruments:</strong> Total Station (electronic distance measurement, coordinate geometry, detail pickup), Theodolite (horizontal and vertical angle measurement)</li>
-            <li><strong>Estimation &amp; Analysis:</strong> MS Excel (quantity estimation, Bill of Quantities [BOQ] preparation, traverse computation and adjustment)</li>
-            <li><strong>Programming:</strong> Python (numerical logic, basic scripting), C (foundational programming)</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL 2: ZOOMABLE FULL-SIZE 1:500 AUTOCAD SURVEY SHEET VIEWER -->
-  <div class="modal-backdrop" id="sheetModal" role="dialog" aria-modal="true" aria-labelledby="sheetModalTitle" hidden>
-    <div class="modal-window sheet-modal-window">
-      <div class="modal-header">
-        <div class="mono modal-title" id="sheetModalTitle">IOE Purwanchal Campus Survey Camp · 2025 · Topographic Map (1:500)</div>
-        <div class="modal-header-actions">
-          <div class="zoom-group" role="group" aria-label="Drawing zoom controls">
-            <button type="button" class="zoom-btn" data-zoom-action="out" aria-label="Zoom out">&minus;</button>
-            <button type="button" class="zoom-btn" data-zoom-action="fit" aria-pressed="true">Fit</button>
-            <button type="button" class="zoom-btn" data-zoom-action="100" aria-pressed="false">100%</button>
-            <button type="button" class="zoom-btn" data-zoom-action="150" aria-pressed="false">150%</button>
-            <button type="button" class="zoom-btn" data-zoom-action="200" aria-pressed="false">200%</button>
-            <button type="button" class="zoom-btn" data-zoom-action="in" aria-label="Zoom in">+</button>
-          </div>
-          <span id="lightboxZoomReadout" class="zoom-readout mono">Fit</span>
-          <a href="./public/assets/aistudio/survey_8ebee179.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
-            <span class="mono">PDF &nearr;</span>
-          </a>
-          <button type="button" class="btn btn-outline btn-sm" id="closeSheetModalBtn">
-            <span class="mono">Close &times;</span>
-          </button>
-        </div>
-      </div>
-      <div class="lightbox-sheet" id="lightboxSheet">
-        <img
-          id="lightboxImage"
-          src="./assets/images/survey-camp-topographic-map.png"
-          alt="Full-size Topographic Map from Purwanchal Campus Dharan Survey Camp 2025 at 1:500 scale"
-          width="2696"
-          height="2072"
-          draggable="false"
-          referrerpolicy="no-referrer"
-        >
-      </div>
-    </div>
-  </div>
+  <!-- Existing scripts for theme toggle, mobile menu, accordion, contact form -->
+  <script src="./js/main.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fieldwork — Bishal Phuyal | Civil Engineering &amp; Surveying Portfolio</title>
+  <meta name="description" content="10-Day Engineering Survey Camp case study — closed-loop traverse control with Total Station and Theodolite, MS Excel coordinate and RL reduction, and a 1:500 AutoCAD topographic base map for IOE Purwanchal Campus, Dharan.">
+  <link rel="canonical" href="https://phuyalbishal.com.np/fieldwork.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fieldwork — Bishal Phuyal">
+  <meta property="og:description" content="10-day survey camp: Total Station &amp; Theodolite traverse control, MS Excel reduction, and 1:500 AutoCAD topographic mapping at IOE Purwanchal Campus.">
+  <meta property="og:image" content="https://phuyalbishal.com.np/assets/images/survey-camp-topographic-map.png">
+  <meta property="og:url" content="https://phuyalbishal.com.np/fieldwork.html">
+  <meta name="theme-color" content="#0a0c14">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (() => {
+      try {
+        const saved = window.localStorage.getItem('bishal-phuyal-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (_e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to main content</a>
+
+  <!-- SHARED NAVIGATION HEADER -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-cell">
+        <a href="./" class="brand-name">Bishal Phuyal</a>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="./" class="nav-link"><span class="idx">01</span>Home</a>
+        <a href="./fieldwork.html" class="nav-link is-active" aria-current="page"><span class="idx">02</span>Fieldwork</a>
+        <a href="./skills.html" class="nav-link"><span class="idx">03</span>Skills</a>
+        <a href="./education.html" class="nav-link"><span class="idx">04</span>Education</a>
+        <a href="./contact.html" class="nav-link"><span class="idx">05</span>Contact</a>
+        <a href="./cv.html" class="nav-link"><span class="idx">06</span>CV</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline btn-sm mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+        <button type="button" class="theme-switch-toggle" data-theme-toggle role="switch" aria-checked="false" aria-label="Toggle dark and light theme" title="Toggle dark and light theme">
+          <span class="theme-opt" data-opt="dark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </span>
+          <span class="theme-switch-track" aria-hidden="true"><span class="theme-switch-thumb"></span></span>
+          <span class="theme-opt" data-opt="light" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
+      <div class="mobile-drawer-inner">
+        <div class="mobile-drawer-links">
+          <a href="./" data-mobile-link><span class="idx">01</span>Home</a>
+          <a href="./fieldwork.html" data-mobile-link class="is-active" aria-current="page"><span class="idx">02</span>Fieldwork</a>
+          <a href="./skills.html" data-mobile-link><span class="idx">03</span>Skills</a>
+          <a href="./education.html" data-mobile-link><span class="idx">04</span>Education</a>
+          <a href="./contact.html" data-mobile-link><span class="idx">05</span>Contact</a>
+          <a href="./cv.html" data-mobile-link><span class="idx">06</span>CV</a>
+        </div>
+        <div class="mobile-drawer-footer">
+          <a href="https://github.com/Bishal-Phuyal" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+          <a href="./cv.html" class="btn btn-primary btn-sm">View CV &darr;</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="swiss-wrapper" id="top">
+
+    <!-- PAGE HERO BAND -->
+    <div class="page-hero" id="top">
+      <div class="header-meta-strip">
+        <span>Fieldwork</span>
+        <span>10-Day Engineering Survey Camp · IOE Purwanchal Campus</span>
+      </div>
+      <div class="page-hero-band">
+        <p class="page-hero-kicker mono">Fieldwork · 02</p>
+        <h1 class="page-hero-title" id="fieldworkTitle">10-Day Engineering Survey Camp <span class="editorial-emphasis">Topographic Mapping</span></h1>
+        <p class="page-hero-sub">
+          A closed-loop traverse control and topographic mapping field exercise completed at IOE, Purwanchal Campus, Dharan — combining Total Station and Theodolite observations, MS Excel coordinate reduction, and a 1:500 AutoCAD 2D base map.
+        </p>
+      </div>
+    </div>
+
+    <!-- PROJECT OVERVIEW -->
+    <div class="page-content">
+      <div class="project-overview">
+        <div class="project-overview-main">
+          <h2 class="project-title" id="projectTitle">
+            Purwanchal Campus <span class="editorial-emphasis">Topographic Base Map</span>
+          </h2>
+          <div class="project-meta">
+            <div class="project-meta-item">
+              <span class="mono">Location:</span>
+              <span>IOE, Purwanchal Campus, Dharan, Nepal</span>
+            </div>
+            <div class="project-meta-item">
+              <span class="mono">Year:</span>
+              <span>2025 (2082 BS)</span>
+            </div>
+            <div class="project-meta-item">
+              <span class="mono">Scale:</span>
+              <span>1:500</span>
+            </div>
+            <div class="project-meta-item">
+              <span class="mono">Instruments:</span>
+              <span>Total Station, Optical Theodolite</span>
+            </div>
+            <div class="project-meta-item">
+              <span class="mono">Software:</span>
+              <span>MS Excel, AutoCAD 2D</span>
+            </div>
+          </div>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.55; margin: 0;">
+            The project delivered a scaled topographic base map of the Purwanchal Campus site following four sequential survey stages — traverse control, detail pickup, survey reduction and adjustment, and 2D CAD drafting.
+          </p>
+        </div>
+        <div class="project-image-wrap">
+          <img
+            src="./assets/images/survey-camp-topographic-map.png"
+            alt="Representative 1:500 topographic base map drafted in AutoCAD for the 2025 IOE Purwanchal Campus Dharan Survey Camp"
+            width="2696"
+            height="2072"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          >
+        </div>
+      </div>
+
+      <!-- FIELDWORK: COMPACT STAGE PILLS -->
+      <div class="field-stages-header" aria-label="Survey camp stages overview">
+        <span class="stage-pill"><span class="stage-pill-num">01</span> Total Station &amp; Theodolite — Traverse Control</span>
+        <span class="stage-pill"><span class="stage-pill-num">02</span> Detail Pickup — Topographic Data Collection</span>
+        <span class="stage-pill"><span class="stage-pill-num">03</span> MS Excel — Survey Reduction &amp; Adjustment</span>
+        <span class="stage-pill"><span class="stage-pill-num">04</span> AutoCAD 2D — Drafting</span>
+      </div>
+
+      <!-- 4 EXPANDABLE STAGES (refined existing accordion) -->
+      <section class="accordion-section" aria-labelledby="stagesTitle">
+        <div class="section-header">
+          <div class="sec-index">Workflow</div>
+          <div class="sec-title-wrap">
+            <h2 class="sec-title" id="stagesTitle">Four Survey <span class="editorial-emphasis">Stages</span></h2>
+          </div>
+          <div class="sec-meta mono">
+            Click a stage to expand<br>
+            Detailed explanations &amp; task lists
+          </div>
+        </div>
+
+        <div class="grid-12">
+          <div class="col-span-5 cell-border-r">
+            <div class="stage-tabs" id="fieldworkStages" aria-label="Survey camp stages">
+
+              <button type="button" class="stage-tab" data-stage="1" aria-expanded="false">
+                <div class="stage-tab-top">
+                  <span class="stage-num">Stage 1</span>
+                  <span class="stage-top-right">
+                    <span class="stage-tag">Total Station &amp; Theodolite</span>
+                    <span class="stage-toggle-icon" aria-hidden="true"></span>
+                  </span>
+                </div>
+                <div class="stage-name">Traverse Control</div>
+                <p class="stage-desc">
+                  Executed closed-loop traverse observations across primary control stations using a Total Station and Theodolite, performing systematic backsight and foresight checks.
+                </p>
+                <div class="stage-bullets-collapse">
+                  <div class="stage-bullets-inner">
+                    <ul class="stage-bullets">
+                      <li>Closed-loop traverse tying primary control stations across the Purwanchal Campus boundary.</li>
+                      <li>Systematic backsight and foresight checks with Total Station and Theodolite setups.</li>
+                      <li>Face-left and face-right angular checks to eliminate collimation and observational error.</li>
+                    </ul>
+                  </div>
+                </div>
+              </button>
+
+              <button type="button" class="stage-tab" data-stage="2" aria-expanded="false">
+                <div class="stage-tab-top">
+                  <span class="stage-num">Stage 2</span>
+                  <span class="stage-top-right">
+                    <span class="stage-tag">Detail Pickup</span>
+                    <span class="stage-toggle-icon" aria-hidden="true"></span>
+                  </span>
+                </div>
+                <div class="stage-name">Topographic Data Collection</div>
+                <p class="stage-desc">
+                  Recorded horizontal and vertical zenith angles, slope distances, and terrain details covering campus roads, retaining walls, ridges, and department buildings.
+                </p>
+                <div class="stage-bullets-collapse">
+                  <div class="stage-bullets-inner">
+                    <ul class="stage-bullets">
+                      <li>Picked up department buildings, road networks, retaining walls, and drainage features.</li>
+                      <li>Captured natural terrain breaklines, ridges, and spot elevations for contouring.</li>
+                      <li>Maintained structured field book logs cross-referenced with station benchmarks.</li>
+                    </ul>
+                  </div>
+                </div>
+              </button>
+
+              <button type="button" class="stage-tab" data-stage="3" aria-expanded="false">
+                <div class="stage-tab-top">
+                  <span class="stage-num">Stage 3</span>
+                  <span class="stage-top-right">
+                    <span class="stage-tag">MS Excel Computation</span>
+                    <span class="stage-toggle-icon" aria-hidden="true"></span>
+                  </span>
+                </div>
+                <div class="stage-name">Survey Reduction &amp; Adjustment</div>
+                <p class="stage-desc">
+                  Computed reduced levels (RL), northing/easting coordinates, and angular/linear closure adjustments using MS Excel.
+                </p>
+                <div class="stage-bullets-collapse">
+                  <div class="stage-bullets-inner">
+                    <ul class="stage-bullets">
+                      <li>Balanced angular misclosure and adjusted linear closure via Bowditch's rule.</li>
+                      <li>Converted raw slope distances and zenith angles into 3D coordinates and elevations.</li>
+                      <li>Prepared validated coordinate reduction sheets ready for AutoCAD base plotting.</li>
+                    </ul>
+                  </div>
+                </div>
+              </button>
+
+              <button type="button" class="stage-tab" data-stage="4" aria-expanded="false">
+                <div class="stage-tab-top">
+                  <span class="stage-num">Stage 4</span>
+                  <span class="stage-top-right">
+                    <span class="stage-tag">AutoCAD 2D</span>
+                    <span class="stage-toggle-icon" aria-hidden="true"></span>
+                  </span>
+                </div>
+                <div class="stage-name">CAD Drafting</div>
+                <p class="stage-desc">
+                  Produced a scaled 1:500 topographic base map in AutoCAD featuring organized layers for control benchmarks, structures, road networks, contours/terrain features, and coordinate tables.
+                </p>
+                <div class="stage-bullets-collapse">
+                  <div class="stage-bullets-inner">
+                    <ul class="stage-bullets">
+                      <li>Organized CAD layers for control benchmarks, buildings, road networks, and contours.</li>
+                      <li>Integrated coordinate table, North orientation arrow, and engineering legend.</li>
+                      <li>Exported final 1:500 scale topographic deliverable sheet for review.</li>
+                    </ul>
+                  </div>
+                </div>
+              </button>
+
+            </div>
+          </div>
+
+          <!-- Right: 1:500 AutoCAD Topographic Sheet -->
+          <div class="col-span-7">
+            <div class="cad-viewport-container">
+              <div class="cad-toolbar">
+                <div class="mono sheet-label">1:500 AutoCAD Topographic Sheet · IOE Purwanchal Campus · 2025</div>
+                <button type="button" class="btn btn-outline btn-sm cad-inspect-btn" id="openSheetModalBtn">
+                  <span class="mono">Inspect Full Sheet &nearr;</span>
+                </button>
+              </div>
+
+              <div class="cad-sheet-wrap" id="cadSheetView">
+                <button type="button" class="sheet-preview-trigger" id="openSheetImageBtn" aria-label="Open full-size 1:500 topographic survey map">
+                  <img
+                    src="./assets/images/survey-camp-topographic-map.png"
+                    alt="Actual 1:500 topographic base map drafted in AutoCAD for the 2025 IOE Purwanchal Campus Dharan Survey Camp"
+                    width="2696"
+                    height="2072"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  >
+                </button>
+              </div>
+
+              <div class="cad-statusbar">
+                <div class="coord-readout">
+                  1:500 Topographic Base Map · Click drawing or <span>Inspect Full Sheet</span> to zoom
+                </div>
+                <div class="cad-status-links">
+                  <a href="./public/assets/aistudio/survey_8ebee179.pdf" target="_blank" rel="noopener noreferrer" class="cad-pdf-link">View AutoCAD Topo Sheet (PDF) &nearr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- MAP LIGHTBOX MODAL -->
+            <div class="modal-backdrop" id="sheetModal" role="dialog" aria-modal="true" aria-labelledby="sheetModalTitle" hidden>
+              <div class="modal-window sheet-modal-window">
+                <div class="modal-header">
+                  <div class="mono modal-title" id="sheetModalTitle">IOE Purwanchal Campus Survey Camp · 2025 · Topographic Map (1:500)</div>
+                  <div class="modal-header-actions">
+                    <div class="zoom-group" role="group" aria-label="Drawing zoom controls">
+                      <button type="button" class="zoom-btn" data-zoom-action="out" aria-label="Zoom out">&minus;</button>
+                      <button type="button" class="zoom-btn" data-zoom-action="fit" aria-pressed="true">Fit</button>
+                      <button type="button" class="zoom-btn" data-zoom-action="100" aria-pressed="false">100%</button>
+                      <button type="button" class="zoom-btn" data-zoom-action="150" aria-pressed="false">150%</button>
+                      <button type="button" class="zoom-btn" data-zoom-action="200" aria-pressed="false">200%</button>
+                      <button type="button" class="zoom-btn" data-zoom-action="in" aria-label="Zoom in">+</button>
+                    </div>
+                    <span id="lightboxZoomReadout" class="zoom-readout mono">Fit</span>
+                    <a href="./public/assets/aistudio/survey_8ebee179.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                      <span class="mono">PDF &nearr;</span>
+                    </a>
+                    <button type="button" class="btn btn-outline btn-sm" id="closeSheetModalBtn">
+                      <span class="mono">Close &times;</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="lightbox-sheet" id="lightboxSheet">
+                  <img
+                    id="lightboxImage"
+                    src="./assets/images/survey-camp-topographic-map.png"
+                    alt="Full-size Topographic Map from Purwanchal Campus Dharan Survey Camp 2025 at 1:500 scale"
+                    width="2696"
+                    height="2072"
+                    draggable="false"
+                    referrerpolicy="no-referrer"
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="site-footer">
+        <div class="footer-bar">
+          <div class="mono">&copy; 2025 Bishal Phuyal · Itahari, Nepal · Civil Engineering &amp; Surveying</div>
+          <div class="footer-actions mono">
+            <a href="./">Back to Home</a>
+            <a href="./skills.html">Skills</a>
+            <a href="./education.html">Education</a>
+            <a href="./contact.html">Contact</a>
+            <a href="./cv.html">Full CV</a>
+            <a href="./assets/docs/Bishal_Phuyal_CV.pdf" download="Bishal_Phuyal_CV.pdf">Download PDF</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+  </main>
+</body>
+</html>
